@@ -7,9 +7,9 @@
 > **"Why can a cover of *The New Yorker*, *Monocle*, or a 1968 Swiss exhibition poster capture your gaze instantly without shouting, while on YouTube it seems mandatory to look desperate?"**  
 > An editorial research laboratory, design manifesto, and curated visual vault of 64 Swiss-designed thumbnail reference systems engineered for thoughtful YouTube creators, educators, and essayists. Replaces clickbait visual noise with architectural rigor, disciplined typographic tension, and calibrated prompt DNA.
 
-[![Live Web App](https://img.shields.io/badge/Live_App-fixyoureyes.netlify.app-dfff00?style=for-the-badge&logo=googlechrome&logoColor=000000)](https://fixyoureyes.netlify.app)
+[![Live Web App](https://img.shields.io/badge/Live_App-Cloudflare_Workers-dfff00?style=for-the-badge&logo=googlechrome&logoColor=000000)](https://fixyoureyes-youtube-thumbnail-reference-system.emagumroad.workers.dev)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-emanuelebdc%2FFIXYOUREYES--YouTube--Thumbnail--Reference--System-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/emanuelebdc/FIXYOUREYES-YouTube-Thumbnail-Reference-System)
-[![Vault](https://img.shields.io/badge/Vault-64_Swiss_Thumbnail_Systems-0284c7?style=for-the-badge)](https://fixyoureyes.netlify.app)
+[![Vault](https://img.shields.io/badge/Vault-64_Swiss_Thumbnail_Systems-0284c7?style=for-the-badge)](https://fixyoureyes-youtube-thumbnail-reference-system.emagumroad.workers.dev)
 [![Download ZIP](https://img.shields.io/badge/Download-ZIP-black?style=for-the-badge)](https://github.com/emanuelebdc/FIXYOUREYES-YouTube-Thumbnail-Reference-System/archive/refs/heads/main.zip)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black?style=for-the-badge)](LICENSE)
 
@@ -66,7 +66,7 @@ Every visual reference is designed strictly for the **16:9 widescreen canvas** a
 
 | Parametro | Specifica Tecnica |
 |:---|:---|
-| **Piattaforma di Esecuzione** | 100% Client-Side Web Application & Research Feed (Netlify Edge Hosted) |
+| **Piattaforma di Esecuzione** | 100% Client-Side Web Application & Research Feed (Cloudflare Workers Hosted) |
 | **Tecnologie Frontend** | HTML5 Semantico, CSS3 Modern Custom Properties, Vanilla ES6+ JavaScript |
 | **Dipendenze Esterne** | Zero framework, zero librerie npm, zero build step; Google Fonts opzionali da rete |
 | **Catalogo Referenze** | **64 Sistemi di Copertina 16:9** con metadati e formule prompt complete |
@@ -103,7 +103,7 @@ FIXYOUREYES/
 
 ### Esplorazione Live Online:
 Accedi immediatamente al visual vault deployed:  
-👉 **[https://fixyoureyes.netlify.app/](https://fixyoureyes.netlify.app/)**
+👉 **[https://fixyoureyes-youtube-thumbnail-reference-system.emagumroad.workers.dev/](https://fixyoureyes-youtube-thumbnail-reference-system.emagumroad.workers.dev/)**
 
 ### Download ZIP / Esecuzione Locale
 
