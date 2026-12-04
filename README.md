@@ -10,7 +10,7 @@
 [![Live Web App](https://img.shields.io/badge/Live_App-fixyoureyes.netlify.app-dfff00?style=for-the-badge&logo=googlechrome&logoColor=000000)](https://fixyoureyes.netlify.app)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-emanuelebdc%2FFIXYOUREYES--YouTube--Thumbnail--Reference--System-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/emanuelebdc/FIXYOUREYES-YouTube-Thumbnail-Reference-System)
 [![Vault](https://img.shields.io/badge/Vault-64_Swiss_Thumbnail_Systems-0284c7?style=for-the-badge)](https://fixyoureyes.netlify.app)
-[![Lighthouse 100](https://img.shields.io/badge/Performance-100%2F100_Lighthouse-10b981?style=for-the-badge)](https://fixyoureyes.netlify.app)
+[![Download ZIP](https://img.shields.io/badge/Download-ZIP-black?style=for-the-badge)](https://github.com/emanuelebdc/FIXYOUREYES-YouTube-Thumbnail-Reference-System/archive/refs/heads/main.zip)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black?style=for-the-badge)](LICENSE)
 
 ---
@@ -68,13 +68,13 @@ Every visual reference is designed strictly for the **16:9 widescreen canvas** a
 |:---|:---|
 | **Piattaforma di Esecuzione** | 100% Client-Side Web Application & Research Feed (Netlify Edge Hosted) |
 | **Tecnologie Frontend** | HTML5 Semantico, CSS3 Modern Custom Properties, Vanilla ES6+ JavaScript |
-| **Dipendenze Esterne** | **0** (Zero framework, zero librerie npm, zero build step) |
+| **Dipendenze Esterne** | Zero framework, zero librerie npm, zero build step; Google Fonts opzionali da rete |
 | **Catalogo Referenze** | **64 Sistemi di Copertina 16:9** con metadati e formule prompt complete |
-| **Rapporto d'Aspetto** | 16:9 nativo rigoroso (1280x720 / 1920x1080), zero letterboxing mobile |
+| **Rapporto d'Aspetto** | Catalogo di referenze 16:9; comportamento responsive da collaudare |
 | **Palette Quantizzate** | Valori esadecimali calibrati (Paper `#fbf8f3`, Graphite `#111111`, Acid `#dfff00`, Cobalt `#0022ee`) |
-| **Performance Audit** | **100/100 Lighthouse**: 0ms Cumulative Layout Shift (CLS), WebP ottimizzato |
+| **Performance Audit** | Da verificare sulla versione ripristinata |
 | **Interazioni da Tastiera** | <kbd>Esc</kbd> per chiudere l'ispezione, <kbd>C</kbd> per copiare il prompt, frecce per scorrere |
-| **Privacy e Sicurezza** | Zero tracciamento, zero analytics invasivi, conformità GDPR totale |
+| **Privacy e Sicurezza** | Applicazione client-side; font esterni opzionali. Nessun audit GDPR effettuato sulla versione ripristinata. |
 
 ---
 
@@ -82,18 +82,19 @@ Every visual reference is designed strictly for the **16:9 widescreen canvas** a
 
 ```text
 FIXYOUREYES/
-├── index.html                  # Feed a colonna singola 16:9 e drawer laterale
-├── style.css                   # Scale tipografiche ad alta densità e regole sticky
-├── app.js                      # Motore modale reattivo e ponte per gli appunti
-├── assets/                     # Referenze 16:9 ad alta risoluzione e studi di design
-│   ├── social-preview.jpg      # Banner 16:9 hero ufficiale
-│   ├── fixyoureyes-home-preview.png
-│   ├── fixyoureyes-modal-preview.png
-│   ├── fixyoureyes-menu-preview.png
-│   ├── proposta-01-swiss-grid.jpg
-│   ├── proposta-02-broadsheet.jpg
-│   └── proposta-03-red-stripe.jpg
-└── README.md                   # Documentazione ufficiale e manifesto
+├── index.html
+├── css/style.css
+├── js/app.js
+├── js/data.js                  # 64 references and prompt data
+├── images/                     # Original reference images and thumbnails
+├── icons/                      # PWA icons
+├── manifest.webmanifest
+├── sw.js                       # Service worker
+├── assets/                     # Cover and documentation previews
+├── VERSION.txt
+├── RECOVERY.md
+├── LICENSE
+└── README.md
 ```
 
 ---
@@ -104,7 +105,11 @@ FIXYOUREYES/
 Accedi immediatamente al visual vault deployed:  
 👉 **[https://fixyoureyes.netlify.app/](https://fixyoureyes.netlify.app/)**
 
-### Esecuzione Locale:
+### Download ZIP / Esecuzione Locale
+
+**[Download the complete application ZIP](https://github.com/emanuelebdc/FIXYOUREYES-YouTube-Thumbnail-Reference-System/archive/refs/heads/main.zip)**. Extract the archive and run `python3 -m http.server 8080` from the extracted folder, or clone the repository as shown below. No npm installation is required. PWA features require localhost or HTTPS. Full offline image caching and browser behavior are not yet independently validated. See [RECOVERY.md](RECOVERY.md).
+
+### Clone from GitHub:
 ```bash
 git clone https://github.com/emanuelebdc/FIXYOUREYES-YouTube-Thumbnail-Reference-System.git
 cd FIXYOUREYES-YouTube-Thumbnail-Reference-System
