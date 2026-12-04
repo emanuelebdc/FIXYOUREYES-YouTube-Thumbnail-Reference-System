@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800;900&family=Space+Grotesk:wght@700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=2026_swiss_v8">
+  <link rel="stylesheet" href="css/style.css?v=2026_swiss_v9">
 </head>
 <body>
 
@@ -218,6 +218,11 @@
         <!-- Open Source Download Section -->
         <div class="side-menu-group">
           <span class="side-group-label">OPEN SOURCE</span>
+          <button type="button" id="btnInstallApp" class="side-link-item side-install-button" aria-controls="pwaInstallHelp" aria-expanded="false">
+            <span id="installAppLabel">Install app (PWA)</span>
+            <span class="side-arrow" aria-hidden="true">＋</span>
+          </button>
+          <p id="pwaInstallHelp" class="side-project-desc" role="status" hidden></p>
           <a href="https://github.com/emanuelebdc/FIXYOUREYES-YouTube-Thumbnail-Reference-System/archive/refs/heads/main.zip" class="side-link-item" title="Download complete application as ZIP">
             <span>Download app (ZIP)</span>
             <span class="side-arrow" aria-hidden="true">↓</span>
@@ -272,6 +277,6 @@
 
   <!-- Scripts -->
   <script src="js/data.js?v=2026_swiss_v7"></script>
-  <script src="js/app.js?v=2026_swiss_v8"></script>
+  <script src="js/app.js?v=2026_swiss_v9"></script>
 </body>
 </html>

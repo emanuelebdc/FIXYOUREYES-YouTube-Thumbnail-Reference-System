@@ -19,6 +19,23 @@
     currentPackFilter: null
   };
 
+  // --- PWA installation: capture the native prompt before DOM initialization ---
+  let pendingInstallPrompt = null;
+  let installInProgress = false;
+  let appInstalled = false;
+
+  window.addEventListener('beforeinstallprompt', (event) => {
+    event.preventDefault();
+    pendingInstallPrompt = event;
+    updateInstallButton();
+  });
+
+  window.addEventListener('appinstalled', () => {
+    appInstalled = true;
+    pendingInstallPrompt = null;
+    updateInstallButton();
+  });
+
   // --- DOM Elements Cache ---
   const el = {};
 
@@ -58,6 +75,9 @@
     el.btnShareReference = document.getElementById('btnShareReference');
     el.btnEmailShare = document.getElementById('btnEmailShare');
     el.toastContainer = document.getElementById('toastContainer');
+    el.btnInstallApp = document.getElementById('btnInstallApp');
+    el.installAppLabel = document.getElementById('installAppLabel');
+    el.pwaInstallHelp = document.getElementById('pwaInstallHelp');
   }
 
   // --- Initialize Application ---
@@ -65,6 +85,7 @@
     cacheDOM();
     loadData();
     bindEvents();
+    updateInstallButton();
     registerServiceWorker();
     checkUrlHash();
   }
@@ -623,6 +644,8 @@
     el.searchInput.addEventListener('input', handleSearch);
     el.searchClearBtn.addEventListener('click', clearSearch);
 
+    if (el.btnInstallApp) el.btnInstallApp.addEventListener('click', installApp);
+
     // Right Side Menu Events
     if (el.btnOpenSideMenu) el.btnOpenSideMenu.addEventListener('click', openSideMenu);
     if (el.btnCloseSideMenu) el.btnCloseSideMenu.addEventListener('click', closeSideMenu);
@@ -721,6 +744,73 @@
       .replace(/\s+/g, '_')
       .replace(/[^\w\-]+/g, '')
       .replace(/\-\-+/g, '_');
+  }
+
+  // --- Progressive Web App installation ---
+  function isInstalledApp() {
+    return appInstalled || window.matchMedia('(display-mode: standalone)').matches ||
+      window.matchMedia('(display-mode: minimal-ui)').matches || navigator.standalone === true;
+  }
+
+  function updateInstallButton() {
+    const button = document.getElementById('btnInstallApp');
+    const label = document.getElementById('installAppLabel');
+    const help = document.getElementById('pwaInstallHelp');
+    if (!button || !label || !help) return;
+    const installed = isInstalledApp();
+    button.disabled = installed || installInProgress;
+    label.textContent = installed ? 'App installed' : 'Install app (PWA)';
+    if (installed) {
+      help.hidden = true;
+      button.setAttribute('aria-expanded', 'false');
+    }
+  }
+
+  function showInstallHelp() {
+    if (!el.pwaInstallHelp || !el.btnInstallApp) return;
+    const ua = navigator.userAgent || '';
+    const isIOS = /iPad|iPhone|iPod/i.test(ua) ||
+      (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+    const isSafari = /Safari/i.test(ua) && !/Chrome|Chromium|CriOS|Edg|OPR|FxiOS/i.test(ua);
+    let message;
+    if (isIOS) {
+      message = 'Open this site in Safari, tap Share, then Add to Home Screen.';
+    } else if (isSafari && /Macintosh/i.test(ua)) {
+      message = 'On macOS Sonoma or newer, open Safari > File > Add to Dock. On older versions, use a compatible browser such as Chrome.';
+    } else if (/Android/i.test(ua)) {
+      message = 'Open the browser menu and choose Install app or Add to Home screen, if available.';
+    } else {
+      message = 'Use the install icon in the address bar or the browser menu (Install app). If unavailable, open this page in a compatible browser such as Chrome or Edge.';
+    }
+    el.pwaInstallHelp.textContent = message;
+    el.pwaInstallHelp.hidden = false;
+    el.btnInstallApp.setAttribute('aria-expanded', 'true');
+  }
+
+  async function installApp() {
+    if (isInstalledApp() || installInProgress) return;
+    if (!pendingInstallPrompt) {
+      showInstallHelp();
+      return;
+    }
+    const prompt = pendingInstallPrompt;
+    pendingInstallPrompt = null;
+    installInProgress = true;
+    try {
+      // Invoke the native prompt synchronously within the click's user activation.
+      const result = await prompt.prompt();
+      const choice = result || await prompt.userChoice;
+      if (choice && choice.outcome === 'accepted') {
+        showToast('Installation accepted');
+      } else {
+        showToast('Installation cancelled');
+      }
+    } catch (error) {
+      showInstallHelp();
+    } finally {
+      installInProgress = false;
+      updateInstallButton();
+    }
   }
 
   // --- Progressive Web App (PWA) Registration ---
