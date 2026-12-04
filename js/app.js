@@ -403,6 +403,14 @@
 
     // Update Action Button Bindings
     el.btnCopyImage.onclick = () => copyImageToClipboard(item.image, item.title);
+    el.modalImage.onclick = () => copyImageToClipboard(item.image, item.title);
+    el.modalImage.onkeydown = (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        if (!event.repeat) copyImageToClipboard(item.image, item.title);
+      }
+    };
+    el.modalImage.setAttribute('aria-label', 'Copy ' + item.title + ' image to clipboard');
     el.btnDownloadImage.onclick = () => downloadImage(item.image, item.filename || `${slugify(item.title)}.png`);
     el.btnShareReference.onclick = () => shareReference(item);
 
@@ -476,29 +484,31 @@
 
   // --- Action 1: Copy Image to Clipboard ---
   async function copyImageToClipboard(imageSrc, title) {
+    showToast('Copying image...');
     try {
-      showToast('Copying image...');
-      const response = await fetch(imageSrc);
-      const blob = await response.blob();
-
-      if (navigator.clipboard && window.ClipboardItem) {
-        const pngBlob = blob.type === 'image/png' ? blob : await convertBlobToPng(blob);
-        await navigator.clipboard.write([
-          new ClipboardItem({ 'image/png': pngBlob })
-        ]);
-        showToast('Image copied to clipboard');
-      } else {
-        const absoluteUrl = new URL(imageSrc, window.location.href).href;
-        await navigator.clipboard.writeText(absoluteUrl);
-        showToast('Image link copied to clipboard');
+      if (!navigator.clipboard || !navigator.clipboard.write || !window.ClipboardItem) {
+        throw new Error('Image clipboard unsupported');
       }
+
+      // Start clipboard.write during the original click, including on Safari.
+      const pngPromise = fetch(imageSrc).then(async (response) => {
+        if (!response.ok) throw new Error('Image fetch failed');
+        const blob = await response.blob();
+        return blob.type === 'image/png' ? blob : convertBlobToPng(blob);
+      });
+      // Avoid an unhandled rejection if the browser refuses clipboard access.
+      pngPromise.catch(() => {});
+      await navigator.clipboard.write([
+        new ClipboardItem({ 'image/png': pngPromise })
+      ]);
+      showToast('Image copied to clipboard');
     } catch (err) {
       try {
         const absoluteUrl = new URL(imageSrc, window.location.href).href;
         await navigator.clipboard.writeText(absoluteUrl);
-        showToast('Image link copied to clipboard');
+        showToast('Image link copied (image copy unavailable)');
       } catch (e) {
-        showToast('Could not copy image');
+        showToast('Could not copy image — use Download');
       }
     }
   }
