@@ -1,11 +1,11 @@
-const CACHE_NAME = 'fixyoureyes-v2026-pack09-v11';
+const CACHE_NAME = 'fixyoureyes-v2026-favorites-v12';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './css/style.css?v=2026_pack09_v11',
-  './js/app.js?v=2026_pack09_v11',
-  './js/data.js?v=2026_pack09_v11',
+  './css/style.css?v=2026_favorites_v12',
+  './js/app.js?v=2026_favorites_v12',
+  './js/data.js?v=2026_favorites_v12',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/favicon.png'

@@ -16,7 +16,10 @@
     modalCurrentIndex: 0,
     currentPromptIndex: 0,
     searchQuery: '',
-    currentPackFilter: null
+    currentPackFilter: null,
+    styleFilter: 'all',
+    favoritesOnly: false,
+    favorites: readFavorites()
   };
 
   // --- PWA installation: capture the native prompt before DOM initialization ---
@@ -99,21 +102,40 @@
     }
 
     state.filteredItems = [...state.items];
-    renderCollectionFilter();
+    syncControls();
     updateCounterBadge();
     renderGallery();
   }
 
-  function renderCollectionFilter() {
-    const select = document.getElementById('collectionFilter');
-    if (!select) return;
-    const counts = new Map();
-    state.items.forEach(item => { if (item.pack) counts.set(item.pack, (counts.get(item.pack) || 0) + 1); });
-    select.replaceChildren(new Option('All collections (' + state.items.length + ')', ''));
-    [...counts].sort((a,b) => b[0].localeCompare(a[0], undefined, {numeric:true})).forEach(([name,count]) => {
-      select.add(new Option(name + ' (' + count + ')', name));
-    });
-    select.value = state.currentPackFilter || '';
+  const FAVORITE_KEY = 'fixyoureyes.favorites.v1';
+  function readFavorites() {
+    try { const ids = JSON.parse(localStorage.getItem('fixyoureyes.favorites.v1') || '[]'); return new Set(Array.isArray(ids) ? ids.filter(x => typeof x === 'string') : []); } catch { return new Set(); }
+  }
+  function styleGroups(item) {
+    const n = Number((item.id || '').split('-').pop());
+    const groups = [];
+    if ([1,2,4,6,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,51,52,53,54,56,65,67,69,70,71,72].includes(n)) groups.push('editorial');
+    if ([3,5,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,49,50,51,52,55,56,67,68,69,72].includes(n)) groups.push('graphic');
+    if ([7,25,26,27,28,29,30,31,32,65,66,70].includes(n)) groups.push('digital');
+    if (n >= 57 && n <= 72) groups.push('typography');
+    return groups;
+  }
+  function syncControls() {
+    document.querySelectorAll('.quick-tag').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.style===state.styleFilter)));
+    const f=document.getElementById('favoritesToggle'); if(f) {f.setAttribute('aria-pressed',String(state.favoritesOnly));f.firstChild.textContent=state.favoritesOnly?'★ FAVORITES ':'☆ FAVORITES ';}
+    const c=document.getElementById('favoritesCount');if(c)c.textContent=state.items.filter(x=>state.favorites.has(x.id)).length;
+  }
+  function updateStar(btn,item) {
+    const saved=state.favorites.has(item.id); btn.textContent=saved?'★':'☆'; btn.setAttribute('aria-pressed',String(saved));btn.setAttribute('aria-label',(saved?'Remove favorite: ':'Save favorite: ')+item.title);btn.title=saved?'Remove favorite':'Save favorite';
+  }
+  function toggleFavorite(item,button,fromModal=false) {
+    const saved=state.favorites.has(item.id);
+    if(saved)state.favorites.delete(item.id);else state.favorites.add(item.id);
+    let persisted=true;try{localStorage.setItem(FAVORITE_KEY,JSON.stringify([...state.favorites]));}catch{persisted=false;}
+    updateStar(button,item);
+    if(fromModal && state.favoritesOnly && saved) closeModal();
+    if(state.favoritesOnly && saved) applyFilters();else {syncControls(); if(fromModal)renderGallery(); else {const m=document.getElementById('modalFavorite'); if(m && el.referenceModal.classList.contains('open'))updateStar(m,item);}}
+    showToast(persisted?(saved?'Removed from favorites':'Saved to favorites'):'Favorites saved for this session only');
   }
 
   // --- Update Dynamic Counter Badge & Subtitles ---
@@ -184,12 +206,15 @@
 
     if (state.searchQuery) {
       list = list.filter((item) => {
-        const haystack = [item.title, item.pack, item.typography, item.composition, item.styleNotes, ...(item.tags || [])].filter(Boolean).join(' ').toLowerCase();
+        const haystack = [item.title, item.pack, item.typography, item.composition, item.styleNotes, ...styleGroups(item), ...(item.tags || [])].filter(Boolean).join(' ').toLowerCase();
         return state.searchQuery.split(/\s+/).every(term => haystack.includes(term));
       });
     }
 
+    if(state.styleFilter !== 'all') list=list.filter(item=>styleGroups(item).includes(state.styleFilter));
+    if(state.favoritesOnly) list=list.filter(item=>state.favorites.has(item.id));
     state.filteredItems = list;
+    syncControls();
     updateCounterBadge();
     renderGallery();
   }
@@ -219,8 +244,8 @@
     if (state.filteredItems.length === 0) {
       el.galleryGrid.innerHTML = `
         <div class="empty-search-state">
-          <p class="empty-state-title">NO REFERENCE FOUND</p>
-          <p class="empty-state-subtitle">Try a different search query or clear the filter.</p>
+          <p class="empty-state-title">${state.favoritesOnly ? "NO FAVORITES MATCH" : "NO REFERENCE FOUND"}</p>
+          <p class="empty-state-subtitle">${state.favoritesOnly ? "Save a reference using its star, or clear the search and style filter." : "Try a different search query or clear the filter."}</p>
         </div>
       `;
       renderPagination(0);
@@ -241,25 +266,13 @@
       const globalFilteredIndex = startIndex + pageRelativeIndex;
       const card = document.createElement('article');
       card.className = 'vault-ref-card';
-      card.tabIndex = 0;
-      card.setAttribute('role', 'button');
-      card.setAttribute('aria-label', `View reference: ${item.title}`);
-
-      // ONLY FULL UNCROPPED 16:9 IMAGE with 16:9 & YOUTUBE badges
-      card.innerHTML = `
-        <img src="${item.image}" alt="${escapeHtml(item.title)}" loading="lazy" class="card-image">
-        <span class="card-tag tag-format">16:9</span>
-        <span class="card-tag tag-platform">YOUTUBE</span>
-      `;
-
-      card.addEventListener('click', () => openModal(globalFilteredIndex));
-      card.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          openModal(globalFilteredIndex);
-        }
-      });
-
+      const copy=document.createElement('button');copy.type='button';copy.className='ref-copy';copy.setAttribute('aria-label','Copy image: '+item.title);copy.title='Click to copy image';
+      const img=document.createElement('img');img.src=item.preview || item.image;img.alt=item.title;img.loading='lazy';img.decoding='async';img.className='card-image';if(item.preview)img.addEventListener('error',()=>{if(img.getAttribute('src')!==item.image)img.src=item.image;},{once:true});
+      copy.appendChild(img);copy.addEventListener('click',()=>copyImageToClipboard(item.image,item.title));
+      const tools=document.createElement('div');tools.className='ref-tools';
+      const detail=document.createElement('button');detail.type='button';detail.className='ref-tool';detail.textContent='ⓘ';detail.title='View details and prompts';detail.setAttribute('aria-label','Details: '+item.title);detail.addEventListener('click',()=>openModal(globalFilteredIndex));
+      const star=document.createElement('button');star.type='button';star.className='ref-tool ref-star';updateStar(star,item);star.addEventListener('click',()=>toggleFavorite(item,star));
+      tools.append(detail,star);card.append(copy,tools);
       el.galleryGrid.appendChild(card);
     });
 
@@ -402,6 +415,7 @@
     el.modalImage.src = item.image;
     el.modalImage.alt = item.title;
     el.modalTitle.textContent = item.title;
+    const modalStar=document.getElementById('modalFavorite');if(modalStar){updateStar(modalStar,item);modalStar.onclick=()=>toggleFavorite(item,modalStar,true);}
     const notes = document.getElementById('modalStyleNotes');
     if (notes) { notes.textContent = [item.pack, item.typography, item.composition, item.styleNotes].filter(Boolean).join(' · '); notes.hidden = !notes.textContent; }
 
@@ -548,19 +562,21 @@
   function convertBlobToPng(blob) {
     return new Promise((resolve, reject) => {
       const img = new Image();
+      const objectUrl=URL.createObjectURL(blob);
       img.onload = () => {
         const canvas = document.createElement('canvas');
         canvas.width = img.naturalWidth || img.width;
         canvas.height = img.naturalHeight || img.height;
         const ctx = canvas.getContext('2d');
         ctx.drawImage(img, 0, 0);
+        URL.revokeObjectURL(objectUrl);
         canvas.toBlob((pngBlob) => {
           if (pngBlob) resolve(pngBlob);
           else reject(new Error('Canvas conversion to PNG failed'));
         }, 'image/png');
       };
-      img.onerror = reject;
-      img.src = URL.createObjectURL(blob);
+      img.onerror = e=>{URL.revokeObjectURL(objectUrl);reject(e);};
+      img.src = objectUrl;
     });
   }
 
@@ -654,7 +670,8 @@
     // Search input
     el.searchInput.addEventListener('input', handleSearch);
     el.searchClearBtn.addEventListener('click', clearSearch);
-    document.getElementById('collectionFilter')?.addEventListener('change', e => filterByPack(e.target.value));
+    document.querySelectorAll('.quick-tag').forEach(btn=>btn.addEventListener('click',()=>{state.styleFilter=btn.dataset.style;state.currentPage=1;applyFilters();}));
+    document.getElementById('favoritesToggle').addEventListener('click',()=>{state.favoritesOnly=!state.favoritesOnly;state.styleFilter='all';state.searchQuery='';el.searchInput.value='';el.searchClearBtn.classList.remove('active');state.currentPage=1;applyFilters();});
 
     if (el.btnInstallApp) el.btnInstallApp.addEventListener('click', installApp);
 

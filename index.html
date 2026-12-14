@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800;900&family=Space+Grotesk:wght@700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=2026_pack09_v11">
+  <link rel="stylesheet" href="css/style.css?v=2026_favorites_v12">
 </head>
 <body>
 
@@ -56,7 +56,7 @@
           <button id="searchClearBtn" class="search-clear-btn" aria-label="Clear search" title="Clear">✕</button>
         </div>
       </div>
-      <div class="collection-filter-row"><label for="collectionFilter">COLLECTION</label><select id="collectionFilter" aria-label="Filter by collection"><option value="">All collections</option></select></div>
+      <div class="quick-filters" role="group" aria-label="Filter by visual style"><button class="quick-tag" data-style="all" aria-pressed="true">ALL</button><button class="quick-tag" data-style="editorial" aria-pressed="false">EDITORIAL</button><button class="quick-tag" data-style="graphic" aria-pressed="false">GRAPHIC</button><button class="quick-tag" data-style="digital" aria-pressed="false">DIGITAL</button><button class="quick-tag" data-style="typography" aria-pressed="false">TYPOGRAPHY</button></div><div class="quick-actions"><button type="button" id="favoritesToggle" aria-pressed="false" class="favorites-toggle">☆ FAVORITES <span id="favoritesCount">0</span></button><span class="quick-hint">CLICK IMAGE TO COPY</span></div>
     </div>
   </header>
 
@@ -97,7 +97,7 @@
               <span class="nav-arrow-icon">→</span>
             </button>
           </div>
-          <button id="modalCloseBtn" class="modal-close-btn" title="Close (Esc)" aria-label="Close Reference Detail">✕</button>
+          <button id="modalFavorite" type="button" class="modal-favorite" aria-label="Save reference" aria-pressed="false">☆</button><button id="modalCloseBtn" class="modal-close-btn" title="Close (Esc)" aria-label="Close Reference Detail">✕</button>
         </header>
 
         <!-- 16:9 Full Uncropped Reference Image (NO CROPPING) -->
@@ -278,8 +278,8 @@
   <div id="toastContainer" class="toast-container" aria-live="polite"></div>
 
   <!-- Scripts -->
-  <script src="js/data.js?v=2026_pack09_v11"></script>
-  <script src="js/app.js?v=2026_pack09_v11"></script>
+  <script src="js/data.js?v=2026_favorites_v12"></script>
+  <script src="js/app.js?v=2026_favorites_v12"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"cfec006e98504904a8faf6e3c07e3016","spa":false}'></script>
 </body>
 </html>
