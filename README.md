@@ -99,6 +99,10 @@ FIXYOUREYES/
 
 ---
 
+## Collection browsing
+
+Filter the vault by collection and combine the filter with keyword search. Reference detail cards display collection and typography/composition notes when available. The archive still contains 64 published references.
+
 ## ✦ Quickstart & Live Exploration
 
 ### Esplorazione Live Online:

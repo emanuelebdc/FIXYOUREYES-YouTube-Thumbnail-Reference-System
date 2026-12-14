@@ -1,11 +1,11 @@
-const CACHE_NAME = 'fixyoureyes-v2026-swiss-v9';
+const CACHE_NAME = 'fixyoureyes-v2026-collections-v10';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './css/style.css?v=2026_swiss_v9',
-  './js/app.js?v=2026_swiss_v9',
-  './js/data.js?v=2026_swiss_v7',
+  './css/style.css?v=2026_collections_v10',
+  './js/app.js?v=2026_collections_v10',
+  './js/data.js?v=2026_collections_v10',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/favicon.png'
@@ -26,7 +26,7 @@ self.addEventListener('activate', (event) => {
     caches.keys().then((cacheNames) => {
       return Promise.all(
         cacheNames.map((name) => {
-          if (name !== CACHE_NAME) {
+          if (name.startsWith('fixyoureyes-') && name !== CACHE_NAME) {
             return caches.delete(name);
           }
         })
@@ -40,7 +40,7 @@ self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
 
   const url = new URL(event.request.url);
-  if (!url.protocol.startsWith('http')) return;
+  if (url.origin !== self.location.origin) return;
 
   // HTML / Navigation requests: NETWORK-FIRST with offline cache fallback
   if (event.request.mode === 'navigate' || event.request.destination === 'document' || url.pathname.endsWith('.html') || url.pathname === '/' || url.pathname.endsWith('/')) {
@@ -71,7 +71,7 @@ self.addEventListener('fetch', (event) => {
         return networkResponse;
       }).catch(() => {});
 
-      return cachedResponse || fetchPromise;
+      return cachedResponse || fetchPromise.then(response => response || new Response('Offline', {status:503}));
     })
   );
 });

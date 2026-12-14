@@ -1161,3 +1161,11 @@ button {
     display: none;
   }
 }
+
+/* Collection browsing and reference design notes */
+.collection-filter-row{display:flex;align-items:center;gap:.75rem;margin-top:.75rem;color:#111;min-width:0}
+.collection-filter-row label{font-size:.8rem;font-weight:800;letter-spacing:.04em;flex:none}
+.collection-filter-row select{font:inherit;font-size:1rem;font-weight:700;color:#111;background:#fff;border:2px solid #111;padding:.6rem;min-height:44px;min-width:0;flex:1;cursor:pointer}
+.collection-filter-row select:focus-visible{outline:3px solid #111;outline-offset:3px}
+.modal-style-notes{font-size:1rem;line-height:1.55;color:#222;font-weight:600;overflow-wrap:anywhere}
+@media(max-width:480px){.collection-filter-row label{font-size:.7rem}.collection-filter-row select{font-size:.9rem}}

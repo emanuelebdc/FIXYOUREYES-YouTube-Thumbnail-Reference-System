@@ -99,8 +99,21 @@
     }
 
     state.filteredItems = [...state.items];
+    renderCollectionFilter();
     updateCounterBadge();
     renderGallery();
+  }
+
+  function renderCollectionFilter() {
+    const select = document.getElementById('collectionFilter');
+    if (!select) return;
+    const counts = new Map();
+    state.items.forEach(item => { if (item.pack) counts.set(item.pack, (counts.get(item.pack) || 0) + 1); });
+    select.replaceChildren(new Option('All collections (' + state.items.length + ')', ''));
+    [...counts].sort((a,b) => b[0].localeCompare(a[0], undefined, {numeric:true})).forEach(([name,count]) => {
+      select.add(new Option(name + ' (' + count + ')', name));
+    });
+    select.value = state.currentPackFilter || '';
   }
 
   // --- Update Dynamic Counter Badge & Subtitles ---
@@ -132,7 +145,6 @@
   // --- Search & Filter ---
   function handleSearch(e) {
     state.searchQuery = e.target.value.trim().toLowerCase();
-    state.currentPackFilter = null;
     state.currentPage = 1;
 
     if (state.searchQuery.length > 0) {
@@ -147,7 +159,6 @@
   function clearSearch() {
     el.searchInput.value = '';
     state.searchQuery = '';
-    state.currentPackFilter = null;
     el.searchClearBtn.classList.remove('active');
     state.currentPage = 1;
     applyFilters();
@@ -155,10 +166,9 @@
   }
 
   function filterByPack(packName) {
-    state.currentPackFilter = packName;
-    state.searchQuery = '';
-    el.searchInput.value = '';
-    el.searchClearBtn.classList.remove('active');
+    state.currentPackFilter = packName || null;
+    const select = document.getElementById('collectionFilter');
+    if (select) select.value = packName || '';
     state.currentPage = 1;
     applyFilters();
     closeSideMenu();
@@ -174,9 +184,8 @@
 
     if (state.searchQuery) {
       list = list.filter((item) => {
-        const titleMatch = item.title && item.title.toLowerCase().includes(state.searchQuery);
-        const packMatch = item.pack && item.pack.toLowerCase().includes(state.searchQuery);
-        return titleMatch || packMatch;
+        const haystack = [item.title, item.pack, item.typography, item.composition, item.styleNotes, ...(item.tags || [])].filter(Boolean).join(' ').toLowerCase();
+        return state.searchQuery.split(/\s+/).every(term => haystack.includes(term));
       });
     }
 
@@ -335,7 +344,7 @@
 
   // --- Reference Detail Modal ---
   function openModal(index) {
-    if (!el.referenceModal) return;
+    if (!el.referenceModal || !state.filteredItems.length) return;
     if (index < 0) index = 0;
     if (index >= state.filteredItems.length) index = state.filteredItems.length - 1;
 
@@ -393,6 +402,8 @@
     el.modalImage.src = item.image;
     el.modalImage.alt = item.title;
     el.modalTitle.textContent = item.title;
+    const notes = document.getElementById('modalStyleNotes');
+    if (notes) { notes.textContent = [item.pack, item.typography, item.composition, item.styleNotes].filter(Boolean).join(' · '); notes.hidden = !notes.textContent; }
 
     // Sync URL hash with active modal item
     if (item.id && window.location.hash !== '#' + item.id) {
@@ -643,6 +654,7 @@
     // Search input
     el.searchInput.addEventListener('input', handleSearch);
     el.searchClearBtn.addEventListener('click', clearSearch);
+    document.getElementById('collectionFilter')?.addEventListener('change', e => filterByPack(e.target.value));
 
     if (el.btnInstallApp) el.btnInstallApp.addEventListener('click', installApp);
 
@@ -667,10 +679,17 @@
           closeModal();
         }
       } else {
-        const itemIndex = state.filteredItems.findIndex((item) => item.id === hash);
-        if (itemIndex !== -1 && itemIndex !== state.modalCurrentIndex) {
-          openModal(itemIndex);
+        let itemIndex = state.filteredItems.findIndex((item) => item.id === hash);
+        if (itemIndex === -1 && state.items.some(item => item.id === hash)) {
+          state.currentPackFilter = null;
+          state.searchQuery = '';
+          el.searchInput.value = '';
+          el.searchClearBtn.classList.remove('active');
+          renderCollectionFilter();
+          applyFilters();
+          itemIndex = state.filteredItems.findIndex(item => item.id === hash);
         }
+        if (itemIndex !== -1 && (itemIndex !== state.modalCurrentIndex || !el.referenceModal.classList.contains('open'))) openModal(itemIndex);
       }
     });
 
