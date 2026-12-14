@@ -18,6 +18,7 @@
     searchQuery: '',
     currentPackFilter: null,
     styleFilter: 'all',
+    colorFilters: new Set(),
     favoritesOnly: false,
     favorites: readFavorites()
   };
@@ -120,7 +121,32 @@
     if (n >= 57 && n <= 72) groups.push('typography');
     return groups;
   }
+  // Broad color families derived from existing palette metadata (not full image segmentation).
+  function colorFamily(hex) {
+    if(typeof hex!=='string'||!/^#[0-9a-f]{6}$/i.test(hex)) return null;
+    const [r,g,b]=[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)/255);
+    const max=Math.max(r,g,b),min=Math.min(r,g,b),d=max-min,l=(max+min)/2;
+    const s=d===0?0:d/(1-Math.abs(2*l-1));
+    let h=0;
+    if(d){h=max===r?60*(((g-b)/d)%6):max===g?60*((b-r)/d+2):60*((r-g)/d+4);if(h<0)h+=360;}
+    if(l<0.13)return 'black';
+    if(l>0.85&&s<0.45)return 'white';
+    if(s<0.16)return l>0.65?'white':l<0.35?'black':null;
+    if(h>=12&&h<55&&l<0.47)return 'brown';
+    if(h<15||h>=345)return 'red';
+    if(h<45)return 'orange';
+    if(h<72)return 'yellow';
+    if(h<165)return 'green';
+    if(h<255)return 'blue';
+    if(h<345)return 'purple';
+    return null;
+  }
+  function paletteFamilies(item) {
+    return new Set((item.palette||[]).map(colorFamily).filter(Boolean));
+  }
   function syncControls() {
+    document.querySelectorAll('.color-filter').forEach(b=>b.setAttribute('aria-pressed',String(state.colorFilters.has(b.dataset.color))));
+    const reset=document.getElementById('resetColors');if(reset)reset.hidden=state.colorFilters.size===0;
     document.querySelectorAll('.quick-tag').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.style===state.styleFilter)));
     const f=document.getElementById('favoritesToggle'); if(f) {f.setAttribute('aria-pressed',String(state.favoritesOnly));f.firstChild.textContent=state.favoritesOnly?'★ FAVORITES ':'☆ FAVORITES ';}
     const c=document.getElementById('favoritesCount');if(c)c.textContent=state.items.filter(x=>state.favorites.has(x.id)).length;
@@ -212,6 +238,7 @@
     }
 
     if(state.styleFilter !== 'all') list=list.filter(item=>styleGroups(item).includes(state.styleFilter));
+    if(state.colorFilters.size)list=list.filter(item=>{const families=paletteFamilies(item);return [...state.colorFilters].every(c=>families.has(c));});
     if(state.favoritesOnly) list=list.filter(item=>state.favorites.has(item.id));
     state.filteredItems = list;
     syncControls();
@@ -245,7 +272,7 @@
       el.galleryGrid.innerHTML = `
         <div class="empty-search-state">
           <p class="empty-state-title">${state.favoritesOnly ? "NO FAVORITES MATCH" : "NO REFERENCE FOUND"}</p>
-          <p class="empty-state-subtitle">${state.favoritesOnly ? "Save a reference using its star, or clear the search and style filter." : "Try a different search query or clear the filter."}</p>
+          <p class="empty-state-subtitle">${state.favoritesOnly ? "Save a reference using its star, or clear the search, style and color filters." : "Try a different search query or clear the filter."}</p>
         </div>
       `;
       renderPagination(0);
@@ -670,8 +697,10 @@
     // Search input
     el.searchInput.addEventListener('input', handleSearch);
     el.searchClearBtn.addEventListener('click', clearSearch);
+    document.querySelectorAll('.color-filter').forEach(btn=>btn.addEventListener('click',()=>{const c=btn.dataset.color;if(state.colorFilters.has(c))state.colorFilters.delete(c);else state.colorFilters.add(c);state.currentPage=1;applyFilters();}));
+    document.getElementById('resetColors')?.addEventListener('click',()=>{state.colorFilters.clear();state.currentPage=1;applyFilters();});
     document.querySelectorAll('.quick-tag').forEach(btn=>btn.addEventListener('click',()=>{state.styleFilter=btn.dataset.style;state.currentPage=1;applyFilters();}));
-    document.getElementById('favoritesToggle').addEventListener('click',()=>{state.favoritesOnly=!state.favoritesOnly;state.styleFilter='all';state.searchQuery='';el.searchInput.value='';el.searchClearBtn.classList.remove('active');state.currentPage=1;applyFilters();});
+    document.getElementById('favoritesToggle').addEventListener('click',()=>{state.favoritesOnly=!state.favoritesOnly;state.currentPage=1;applyFilters();});
 
     if (el.btnInstallApp) el.btnInstallApp.addEventListener('click', installApp);
 

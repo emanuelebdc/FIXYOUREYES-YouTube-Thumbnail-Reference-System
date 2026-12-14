@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800;900&family=Space+Grotesk:wght@700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=2026_favorites_v12">
+  <link rel="stylesheet" href="css/style.css?v=2026_colors_v13">
 </head>
 <body>
 
@@ -56,6 +56,7 @@
           <button id="searchClearBtn" class="search-clear-btn" aria-label="Clear search" title="Clear">✕</button>
         </div>
       </div>
+      <div class="color-filters" role="group" aria-label="Filter by palette color"><button type="button" class="color-filter" data-color="black" style="--swatch:#111111" aria-label="Black" title="Black" aria-pressed="false"></button><button type="button" class="color-filter" data-color="white" style="--swatch:#ffffff" aria-label="White" title="White" aria-pressed="false"></button><button type="button" class="color-filter" data-color="red" style="--swatch:#d82025" aria-label="Red" title="Red" aria-pressed="false"></button><button type="button" class="color-filter" data-color="orange" style="--swatch:#ee7924" aria-label="Orange" title="Orange" aria-pressed="false"></button><button type="button" class="color-filter" data-color="yellow" style="--swatch:#e7cc19" aria-label="Yellow" title="Yellow" aria-pressed="false"></button><button type="button" class="color-filter" data-color="green" style="--swatch:#38a34a" aria-label="Green" title="Green" aria-pressed="false"></button><button type="button" class="color-filter" data-color="blue" style="--swatch:#2477df" aria-label="Blue" title="Blue" aria-pressed="false"></button><button type="button" class="color-filter" data-color="purple" style="--swatch:#9744ac" aria-label="Purple" title="Purple" aria-pressed="false"></button><button type="button" class="color-filter" data-color="brown" style="--swatch:#86512f" aria-label="Brown" title="Brown" aria-pressed="false"></button><button type="button" id="resetColors" class="reset-colors" aria-label="Clear color filters" title="Clear color filters" hidden>×</button></div>
       <div class="quick-filters" role="group" aria-label="Filter by visual style"><button class="quick-tag" data-style="all" aria-pressed="true">ALL</button><button class="quick-tag" data-style="editorial" aria-pressed="false">EDITORIAL</button><button class="quick-tag" data-style="graphic" aria-pressed="false">GRAPHIC</button><button class="quick-tag" data-style="digital" aria-pressed="false">DIGITAL</button><button class="quick-tag" data-style="typography" aria-pressed="false">TYPOGRAPHY</button></div><div class="quick-actions"><button type="button" id="favoritesToggle" aria-pressed="false" class="favorites-toggle">☆ FAVORITES <span id="favoritesCount">0</span></button><span class="quick-hint">CLICK IMAGE TO COPY</span></div>
     </div>
   </header>
@@ -278,8 +279,8 @@
   <div id="toastContainer" class="toast-container" aria-live="polite"></div>
 
   <!-- Scripts -->
-  <script src="js/data.js?v=2026_favorites_v12"></script>
-  <script src="js/app.js?v=2026_favorites_v12"></script>
+  <script src="js/data.js?v=2026_colors_v13"></script>
+  <script src="js/app.js?v=2026_colors_v13"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"cfec006e98504904a8faf6e3c07e3016","spa":false}'></script>
 </body>
 </html>
