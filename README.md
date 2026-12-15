@@ -105,7 +105,7 @@ Eight independent 1280 × 720 WebP reference files, with individual palettes, ty
 
 ## Collection browsing
 
-Use the five style tags (All, Editorial, Graphic, Digital, Typography), combine them with keyword search and nine palette color filters (multiple selected colors must all occur in the reference palette; click again to remove or use the reset button), and toggle Favorites for immediate access. Click any gallery image to copy the original to the clipboard; use the information icon for prompts and details. Stars are saved locally on the current browser. Copying an image requires a compatible browser; a link fallback is clearly announced. Reference detail cards display collection and typography/composition notes when available. The archive contains 72 references across 9 collections. Pack 09 is shown first.
+Browse in one (default), two or three columns, use keyword search, shuffle the archive, and toggle Favorites for immediate access. Click any gallery image to copy the original to the clipboard; use the information icon for prompts and details. Stars are saved locally on the current browser. Copying an image requires a compatible browser; a link fallback is clearly announced. Reference detail cards display collection and typography/composition notes when available. The archive contains 72 references across 9 collections. Pack 09 is shown first.
 
 ## ✦ Quickstart & Live Exploration
 
