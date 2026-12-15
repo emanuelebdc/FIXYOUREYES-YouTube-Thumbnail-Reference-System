@@ -94,11 +94,13 @@
   // --- Load Reference Data ---
   function loadData() {
     if (window.VAULT_DATA && Array.isArray(window.VAULT_DATA.items)) {
-      state.items = window.VAULT_DATA.items;
+      state.items = [...window.VAULT_DATA.items];
     } else {
       state.items = [];
     }
 
+    shuffleReferences(state.items);
+    try { const key = 'fixyoureyes.last-first'; if (state.items.length > 1 && localStorage.getItem(key) === state.items[0].id) state.items.push(state.items.shift()); if (state.items.length) localStorage.setItem(key, state.items[0].id); } catch {}
     state.filteredItems = [...state.items];
     syncControls();
     updateCounterBadge();

@@ -295,7 +295,7 @@ body[data-gallery-columns="4"] .gallery-container{max-width:1500px}
 
   <!-- Scripts -->
   <script src="js/data.js?v=2026_previews_v1"></script>
-  <script src="js/app.js?v=2026_no_prompt_v1"></script>
+  <script src="js/app.js?v=2026_random_launch_v1"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"cfec006e98504904a8faf6e3c07e3016","spa":false}'></script>
 <script id="gallery-layout-script">
 (()=>{const grid=document.getElementById("galleryGrid");const controls=document.querySelectorAll(".layout-button");function setLayout(n){if(![1,2,4].includes(n))return;document.body.dataset.galleryColumns=String(n);grid.dataset.columns=String(n);controls.forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.columns)===n)));}controls.forEach(b=>b.addEventListener("click",()=>setLayout(Number(b.dataset.columns))));setLayout(1);})();

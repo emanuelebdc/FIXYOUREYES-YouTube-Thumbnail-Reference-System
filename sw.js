@@ -1,10 +1,10 @@
-const CACHE_NAME = 'fixyoureyes-v2026-detail-alignment-v1';
+const CACHE_NAME = 'fixyoureyes-v2026-random-launch-v1';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
   './manifest.webmanifest',
   './css/style.css?v=2026_detail_alignment_v1',
-  './js/app.js?v=2026_no_prompt_v1',
+  './js/app.js?v=2026_random_launch_v1',
   './js/data.js?v=2026_previews_v1',
   './icons/icon-192.png',
   './icons/icon-512.png',
