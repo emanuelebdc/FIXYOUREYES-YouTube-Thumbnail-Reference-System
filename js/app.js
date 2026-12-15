@@ -693,7 +693,20 @@
   }
 
   // --- Bind All Events ---
+  function shuffleReferences(list) {
+  const firstOrder = list.slice();
+  for (let i = list.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [list[i], list[j]] = [list[j], list[i]];
+  }
+  if (list.length > 1 && list.every((item,i)=>item===firstOrder[i])) {
+    const j = 1 + Math.floor(Math.random() * (list.length - 1));
+    [list[0], list[j]] = [list[j], list[0]];
+  }
+}
+
   function bindEvents() {
+    document.getElementById('shuffleReferencesBtn')?.addEventListener('click',()=>{shuffleReferences(state.items);state.currentPage=1;applyFilters();});
     // Search input
     el.searchInput.addEventListener('input', handleSearch);
     el.searchClearBtn.addEventListener('click', clearSearch);
