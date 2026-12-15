@@ -1175,3 +1175,19 @@ button {
 
 /* 4.4 palette filters */
 .color-filters{display:flex;align-items:center;gap:clamp(2px,1vw,8px);flex-wrap:wrap;margin-top:.65rem}.color-filter{position:relative;display:grid;place-items:center;width:44px;height:44px;flex:0 0 44px;border:2px solid transparent;color:#111;cursor:pointer}.color-filter::before{content:"";width:29px;height:29px;border-radius:50%!important;background:var(--swatch);border:1.5px solid #111}.color-filter[aria-pressed=true]{border-color:#111}.color-filter[aria-pressed=true]::after{content:"✓";position:absolute;bottom:0;right:0;font-size:.72rem;line-height:1;background:#111;color:#fff;padding:2px}.color-filter:focus-visible,.reset-colors:focus-visible{outline:2px solid #111;outline-offset:2px}.reset-colors{font-size:1.5rem;min-width:44px;min-height:44px;color:#111;border:2px solid #111}.reset-colors[hidden]{display:none}@media(max-width:480px){.color-filters{gap:0}.color-filter{width:32px;height:44px;flex:0 0 32px}.color-filter::before{width:23px;height:23px}.reset-colors{min-width:32px}}
+
+/* Detail modal: shared compact controls and credits */
+.ref-modal-body{gap:1rem}
+.ref-modal-controls-row{--detail-unit:44px;display:flex;flex-direction:row;align-items:flex-end;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;padding:0 0 16px;border-bottom:0}
+.ref-modal-controls-row .palette-group{min-width:0;gap:6px}
+.ref-modal-controls-row .palette-label{font-size:.72rem;line-height:1.2;letter-spacing:.06em}
+.ref-modal-controls-row .palette-swatches-box{gap:6px;flex-wrap:wrap}
+.ref-modal-controls-row .color-swatch-item{box-sizing:border-box;width:var(--detail-unit);height:var(--detail-unit);flex:0 0 auto}
+.ref-modal-controls-row .action-buttons-group{width:auto;display:flex;align-items:center;justify-content:flex-end;gap:6px;flex-wrap:wrap;margin-left:auto}
+.ref-modal-controls-row .swiss-action-btn{box-sizing:border-box;width:var(--detail-unit);height:var(--detail-unit);min-width:var(--detail-unit);padding:0;flex:0 0 auto}
+.ref-modal-controls-row .swiss-btn-chatgpt{box-sizing:border-box;height:var(--detail-unit);padding:0 12px;justify-content:center;white-space:nowrap;gap:8px;letter-spacing:.02em}
+.ref-modal-card-footer{border-top:1.5px solid var(--border-color);margin-top:-1rem;padding:16px 0 0;display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;column-gap:5px;row-gap:2px;font-size:.78rem;line-height:1.5;letter-spacing:.01em}
+.ref-modal-card-footer .card-credit-author{font-size:inherit;line-height:inherit;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.ref-modal-controls-row :is(button,a,[tabindex]):focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:700px){.ref-modal-controls-row{flex-direction:column;align-items:flex-start;gap:14px}.ref-modal-controls-row .action-buttons-group{width:100%;margin-left:0;justify-content:flex-start}.ref-modal-controls-row .swiss-btn-chatgpt{flex:1 1 175px}.ref-modal-card-footer{font-size:.72rem;padding-top:12px}}
+@media(max-width:360px){.ref-modal-controls-row .swiss-btn-chatgpt{flex-basis:100%}}
