@@ -1,6 +1,6 @@
 # Application recovery
 
-Original runtime recovered from commit `8ab6317a8161327cffa13b301dacdf612fadb4c4`. Current README, license and curated cover assets preserved. Historical admin/chat screenshots and separate duplicate reference vault are intentionally not republished. All 64 app reference images remain included.
+Original runtime recovered from commit `8ab6317a8161327cffa13b301dacdf612fadb4c4`. Current README, license and curated cover assets preserved. Historical admin/chat screenshots and separate duplicate reference vault are intentionally not republished. The current curated catalog contains 57 references after 15 originals were removed on 2026-12-15.
 
 ## Local run
 

@@ -5,17 +5,17 @@
 </p>
 
 > **"Why can a cover of *The New Yorker*, *Monocle*, or a 1968 Swiss exhibition poster capture your gaze instantly without shouting, while on YouTube it seems mandatory to look desperate?"**  
-> An editorial research laboratory, design manifesto, and curated visual vault of 72 curated thumbnail reference systems engineered for thoughtful YouTube creators, educators, and essayists. Replaces clickbait visual noise with architectural rigor, disciplined typographic tension, and calibrated prompt DNA.
+> An editorial research laboratory, design manifesto, and curated visual vault of 57 curated thumbnail reference systems engineered for thoughtful YouTube creators, educators, and essayists. Replaces clickbait visual noise with architectural rigor, disciplined typographic tension, and calibrated prompt DNA.
 
 [![Live Web App](https://img.shields.io/badge/Live_App-Cloudflare_Workers-dfff00?style=for-the-badge&logo=googlechrome&logoColor=000000)](https://fixyoureyes-youtube-thumbnail-reference-system.emagumroad.workers.dev)
 [![GitHub Repo](https://img.shields.io/badge/GitHub-emanuelebdc%2FFIXYOUREYES--YouTube--Thumbnail--Reference--System-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/emanuelebdc/FIXYOUREYES-YouTube-Thumbnail-Reference-System)
-[![Vault](https://img.shields.io/badge/Vault-72_Swiss_Thumbnail_Systems-0284c7?style=for-the-badge)](https://fixyoureyes-youtube-thumbnail-reference-system.emagumroad.workers.dev)
+[![Vault](https://img.shields.io/badge/Vault-57_Swiss_Thumbnail_Systems-0284c7?style=for-the-badge)](https://fixyoureyes-youtube-thumbnail-reference-system.emagumroad.workers.dev)
 [![Download ZIP](https://img.shields.io/badge/Download-ZIP-black?style=for-the-badge)](https://github.com/emanuelebdc/FIXYOUREYES-YouTube-Thumbnail-Reference-System/archive/refs/heads/main.zip)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black?style=for-the-badge)](LICENSE)
 
 ---
 
-## Visual Gallery — 72 references
+## Visual Gallery — 57 references
 
 All nine collections. Click any preview to open its full-resolution reference.
 
@@ -29,7 +29,7 @@ All nine collections. Click any preview to open its full-resolution reference.
   <a href="images/references/pack_09_editorial_typography/05_CONCEPTUAL_INK.webp"><img src="images/previews/ref-69.webp" alt="MENTE ESPANSA" width="48%"></a>
   <a href="images/references/pack_09_editorial_typography/06_BLUE_NARRATIVE.webp"><img src="images/previews/ref-70.webp" alt="CONTROL THE CHAOS" width="48%"></a>
   <a href="images/references/pack_09_editorial_typography/07_EDITORIAL_STIPPLING.webp"><img src="images/previews/ref-71.webp" alt="MAKE ROOM TO THINK" width="48%"></a>
-  <a href="images/references/pack_09_editorial_typography/08_YELLOW_MINIMALISM.webp"><img src="images/previews/ref-72.webp" alt="PARLARE DAVVERO" width="48%"></a>
+  <a href="images/references/pack_09_editorial_typography/08_YELLOW_MINIMALISM.webp"><img src="images/previews/ref-57.webp" alt="PARLARE DAVVERO" width="48%"></a>
 </p>
 
 ### Pack 01 — Core Essentials
@@ -65,10 +65,6 @@ All nine collections. Click any preview to open its full-resolution reference.
   <a href="images/references/pack_03_artistic_riot/02_STREET_POSTER.png"><img src="images/previews/ref-18.webp" alt="STREET POSTER" width="48%"></a>
   <a href="images/references/pack_03_artistic_riot/03_RISOGRAPH_PRINT.png"><img src="images/previews/ref-19.webp" alt="RISOGRAPH PRINT" width="48%"></a>
   <a href="images/references/pack_03_artistic_riot/04_HAND_DRAWN_SKETCH.png"><img src="images/previews/ref-20.webp" alt="HAND DRAWN SKETCH" width="48%"></a>
-  <a href="images/references/pack_03_artistic_riot/05_PSYCHEDELIC_MAXIMALISM.png"><img src="images/previews/ref-21.webp" alt="PSYCHEDELIC MAXIMALISM" width="48%"></a>
-  <a href="images/references/pack_03_artistic_riot/06_PAPER_CUTOUT.png"><img src="images/previews/ref-22.webp" alt="PAPER CUTOUT" width="48%"></a>
-  <a href="images/references/pack_03_artistic_riot/07_COMIC_BOOK.png"><img src="images/previews/ref-23.webp" alt="COMIC BOOK" width="48%"></a>
-  <a href="images/references/pack_03_artistic_riot/08_GRAFFITI_COLLAGE.png"><img src="images/previews/ref-24.webp" alt="GRAFFITI COLLAGE" width="48%"></a>
 </p>
 
 ### Pack 04 — Digital Futures
@@ -76,12 +72,6 @@ All nine collections. Click any preview to open its full-resolution reference.
 <p align="center">
   <a href="images/references/pack_04_digital_futures/01_CYBERPUNK.png"><img src="images/previews/ref-25.webp" alt="CYBERPUNK" width="48%"></a>
   <a href="images/references/pack_04_digital_futures/02_GLITCH_ART.png"><img src="images/previews/ref-26.webp" alt="GLITCH ART" width="48%"></a>
-  <a href="images/references/pack_04_digital_futures/03_RETRO_DIGITAL.png"><img src="images/previews/ref-27.webp" alt="RETRO DIGITAL" width="48%"></a>
-  <a href="images/references/pack_04_digital_futures/04_FUTURISTIC_INTERFACE.png"><img src="images/previews/ref-28.webp" alt="FUTURISTIC INTERFACE" width="48%"></a>
-  <a href="images/references/pack_04_digital_futures/05_TECHNICAL_BLUEPRINT.png"><img src="images/previews/ref-29.webp" alt="TECHNICAL BLUEPRINT" width="48%"></a>
-  <a href="images/references/pack_04_digital_futures/06_ISOMETRIC_3D.png"><img src="images/previews/ref-30.webp" alt="ISOMETRIC 3D" width="48%"></a>
-  <a href="images/references/pack_04_digital_futures/07_HOLOGRAPHIC_FUTURISM.png"><img src="images/previews/ref-31.webp" alt="HOLOGRAPHIC FUTURISM" width="48%"></a>
-  <a href="images/references/pack_04_digital_futures/08_Y2K_DIGITAL_MAXIMALISM.png"><img src="images/previews/ref-32.webp" alt="Y2K DIGITAL MAXIMALISM" width="48%"></a>
 </p>
 
 ### Pack 05 — Dark And Luxury
@@ -101,13 +91,8 @@ All nine collections. Click any preview to open its full-resolution reference.
 
 <p align="center">
   <a href="images/references/pack_06_visual_shock/01_IMPOSSIBLE_MAZE.png"><img src="images/previews/ref-41.webp" alt="IMPOSSIBLE MAZE" width="48%"></a>
-  <a href="images/references/pack_06_visual_shock/02_CONTROL_TRANSFER.png"><img src="images/previews/ref-42.webp" alt="CONTROL TRANSFER" width="48%"></a>
-  <a href="images/references/pack_06_visual_shock/03_EVIDENCE_WALL.png"><img src="images/previews/ref-43.webp" alt="EVIDENCE WALL" width="48%"></a>
   <a href="images/references/pack_06_visual_shock/04_EMPTY_THRONE.png"><img src="images/previews/ref-44.webp" alt="EMPTY THRONE" width="48%"></a>
-  <a href="images/references/pack_06_visual_shock/05_MIND_EXPLOSION.png"><img src="images/previews/ref-45.webp" alt="MIND EXPLOSION" width="48%"></a>
-  <a href="images/references/pack_06_visual_shock/06_SYMBOLIC_MONUMENT.png"><img src="images/previews/ref-46.webp" alt="SYMBOLIC MONUMENT" width="48%"></a>
   <a href="images/references/pack_06_visual_shock/07_REVERSE_PERSPECTIVE.png"><img src="images/previews/ref-47.webp" alt="REVERSE PERSPECTIVE" width="48%"></a>
-  <a href="images/references/pack_06_visual_shock/08_SEVEN_DAY_SYSTEM.png"><img src="images/previews/ref-48.webp" alt="SEVEN DAY SYSTEM" width="48%"></a>
 </p>
 
 ### Pack 07 — Conceptual Editorial
@@ -152,7 +137,7 @@ Editorial graphic design does not rely on hysteria:
 
 When generative AI tools arrived (ChatGPT, Midjourney, Flux, Stable Diffusion), most creators simply used them to generate even uglier thumbnails: plastic skin, hyper-glossy fake robots, generic cyberpunk skyscrapers, and fictional financial charts. The problem was never the AI. The problem was the **complete absence of art direction**.
 
-I built **FIXYOUREYES** in Milan to establish an authoritative alternative: **an art-directed research archive and interactive visual engine housing 72 curated thumbnail systems with calibrated prompt DNA.**
+I built **FIXYOUREYES** in Milan to establish an authoritative alternative: **an art-directed research archive and interactive visual engine housing 57 curated thumbnail systems with visual art direction.**
 
 ---
 
@@ -192,7 +177,7 @@ Every visual reference is designed strictly for the **16:9 widescreen canvas** a
 | **Piattaforma di Esecuzione** | 100% Client-Side Web Application & Research Feed (Cloudflare Workers Hosted) |
 | **Tecnologie Frontend** | HTML5 Semantico, CSS3 Modern Custom Properties, Vanilla ES6+ JavaScript |
 | **Dipendenze Esterne** | Zero framework, zero librerie npm, zero build step; Google Fonts opzionali da rete |
-| **Catalogo Referenze** | **72 Sistemi di Copertina 16:9** con metadati e formule prompt complete |
+| **Catalogo Referenze** | **57 Sistemi di Copertina 16:9** con metadati e formule prompt complete |
 | **Rapporto d'Aspetto** | Catalogo di referenze 16:9; comportamento responsive da collaudare |
 | **Palette Quantizzate** | Valori esadecimali calibrati (Paper `#fbf8f3`, Graphite `#111111`, Acid `#dfff00`, Cobalt `#0022ee`) |
 | **Performance Audit** | Da verificare sulla versione ripristinata |
@@ -208,7 +193,7 @@ FIXYOUREYES/
 ├── index.html
 ├── css/style.css
 ├── js/app.js
-├── js/data.js                  # 72 references and prompt data
+├── js/data.js                  # 57 references and prompt data
 ├── images/                     # Original reference images and thumbnails
 ├── icons/                      # PWA icons
 ├── manifest.webmanifest
@@ -228,7 +213,7 @@ Eight independent 1280 × 720 WebP reference files, with individual palettes, ty
 
 ## Collection browsing
 
-Browse in one (default), two or three columns, use keyword search, shuffle the archive, and toggle Favorites for immediate access. Click any gallery image to copy the original to the clipboard; use the information icon for prompts and details. Stars are saved locally on the current browser. Copying an image requires a compatible browser; a link fallback is clearly announced. Reference detail cards display collection and typography/composition notes when available. The archive contains 72 references across 9 collections. Pack 09 is shown first.
+Browse in one (default), two or three columns, use keyword search, shuffle the archive, and toggle Favorites for immediate access. Click any gallery image to copy the original to the clipboard; use the information icon for reference details. Stars are saved locally on the current browser. Copying an image requires a compatible browser; a link fallback is clearly announced. Reference detail cards display collection and typography/composition notes when available. The archive contains 57 references across 9 collections. Pack 09 is shown first.
 
 ## ✦ Quickstart & Live Exploration
 

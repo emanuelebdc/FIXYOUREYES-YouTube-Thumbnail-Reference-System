@@ -1,8 +1,8 @@
 {
-  "references": 72,
-  "original_bytes": 154928603,
-  "gallery_bytes": 16016760,
-  "reduction_percent": 89.66,
+  "references": 57,
+  "original_bytes": 117221044,
+  "gallery_bytes": 12176536,
+  "reduction_percent": 89.61,
   "items": [
     {
       "id": "ref-65",
@@ -145,26 +145,6 @@
       "gallery_bytes": 286596
     },
     {
-      "id": "ref-21",
-      "original_bytes": 3148309,
-      "gallery_bytes": 403068
-    },
-    {
-      "id": "ref-22",
-      "original_bytes": 2792245,
-      "gallery_bytes": 248604
-    },
-    {
-      "id": "ref-23",
-      "original_bytes": 2152667,
-      "gallery_bytes": 196878
-    },
-    {
-      "id": "ref-24",
-      "original_bytes": 2836487,
-      "gallery_bytes": 283378
-    },
-    {
       "id": "ref-25",
       "original_bytes": 1941780,
       "gallery_bytes": 160464
@@ -173,36 +153,6 @@
       "id": "ref-26",
       "original_bytes": 2620536,
       "gallery_bytes": 276774
-    },
-    {
-      "id": "ref-27",
-      "original_bytes": 3148309,
-      "gallery_bytes": 403068
-    },
-    {
-      "id": "ref-28",
-      "original_bytes": 1965277,
-      "gallery_bytes": 188310
-    },
-    {
-      "id": "ref-29",
-      "original_bytes": 2447657,
-      "gallery_bytes": 243156
-    },
-    {
-      "id": "ref-30",
-      "original_bytes": 2312761,
-      "gallery_bytes": 206464
-    },
-    {
-      "id": "ref-31",
-      "original_bytes": 2893884,
-      "gallery_bytes": 305780
-    },
-    {
-      "id": "ref-32",
-      "original_bytes": 2247744,
-      "gallery_bytes": 226422
     },
     {
       "id": "ref-33",
@@ -250,39 +200,14 @@
       "gallery_bytes": 168850
     },
     {
-      "id": "ref-42",
-      "original_bytes": 1656197,
-      "gallery_bytes": 142696
-    },
-    {
-      "id": "ref-43",
-      "original_bytes": 2459754,
-      "gallery_bytes": 221642
-    },
-    {
       "id": "ref-44",
       "original_bytes": 2130591,
       "gallery_bytes": 175666
     },
     {
-      "id": "ref-45",
-      "original_bytes": 3143376,
-      "gallery_bytes": 367832
-    },
-    {
-      "id": "ref-46",
-      "original_bytes": 2156879,
-      "gallery_bytes": 180120
-    },
-    {
       "id": "ref-47",
       "original_bytes": 1536218,
       "gallery_bytes": 84844
-    },
-    {
-      "id": "ref-48",
-      "original_bytes": 2346013,
-      "gallery_bytes": 222806
     },
     {
       "id": "ref-49",
