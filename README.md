@@ -17,108 +17,108 @@
 
 ## Visual Gallery — 57 references
 
-All nine collections. Click any preview to open its full-resolution reference.
+All nine collections. Click any preview to open its full-resolution reference. Originals are stored together in `images/references/`, numbered `FYE-001` through `FYE-057`; optimized previews remain separate.
 
 ### Pack 09 — Editorial Typography & Visual Storytelling
 
 <p align="center">
-  <a href="images/references/pack_09_editorial_typography/01_COSMIC_EDITORIAL.webp"><img src="images/previews/ref-65.webp" alt="WHO CONTROLS THE SKY?" width="48%"></a>
-  <a href="images/references/pack_09_editorial_typography/02_CYBER_NOIR.webp"><img src="images/previews/ref-66.webp" alt="BREAK THE PATTERN" width="48%"></a>
-  <a href="images/references/pack_09_editorial_typography/03_TOPOGRAPHIC_INK.webp"><img src="images/previews/ref-67.webp" alt="THE HIDDEN SIGNAL" width="48%"></a>
-  <a href="images/references/pack_09_editorial_typography/04_MODERNIST_GEOMETRY.webp"><img src="images/previews/ref-68.webp" alt="PENSARE MEGLIO" width="48%"></a>
-  <a href="images/references/pack_09_editorial_typography/05_CONCEPTUAL_INK.webp"><img src="images/previews/ref-69.webp" alt="MENTE ESPANSA" width="48%"></a>
-  <a href="images/references/pack_09_editorial_typography/06_BLUE_NARRATIVE.webp"><img src="images/previews/ref-70.webp" alt="CONTROL THE CHAOS" width="48%"></a>
-  <a href="images/references/pack_09_editorial_typography/07_EDITORIAL_STIPPLING.webp"><img src="images/previews/ref-71.webp" alt="MAKE ROOM TO THINK" width="48%"></a>
-  <a href="images/references/pack_09_editorial_typography/08_YELLOW_MINIMALISM.webp"><img src="images/previews/ref-57.webp" alt="PARLARE DAVVERO" width="48%"></a>
+  <a href="images/references/FYE-001.webp"><img src="images/previews/ref-65.webp" alt="WHO CONTROLS THE SKY?" width="48%"></a>
+  <a href="images/references/FYE-002.webp"><img src="images/previews/ref-66.webp" alt="BREAK THE PATTERN" width="48%"></a>
+  <a href="images/references/FYE-003.webp"><img src="images/previews/ref-67.webp" alt="THE HIDDEN SIGNAL" width="48%"></a>
+  <a href="images/references/FYE-004.webp"><img src="images/previews/ref-68.webp" alt="PENSARE MEGLIO" width="48%"></a>
+  <a href="images/references/FYE-005.webp"><img src="images/previews/ref-69.webp" alt="MENTE ESPANSA" width="48%"></a>
+  <a href="images/references/FYE-006.webp"><img src="images/previews/ref-70.webp" alt="CONTROL THE CHAOS" width="48%"></a>
+  <a href="images/references/FYE-007.webp"><img src="images/previews/ref-71.webp" alt="MAKE ROOM TO THINK" width="48%"></a>
+  <a href="images/references/FYE-008.webp"><img src="images/previews/ref-57.webp" alt="PARLARE DAVVERO" width="48%"></a>
 </p>
 
 ### Pack 01 — Core Essentials
 
 <p align="center">
-  <a href="images/references/pack_01_core_essentials/01_EDITORIAL_ILLUSTRATION.png"><img src="images/previews/ref-01.webp" alt="EDITORIAL ILLUSTRATION" width="48%"></a>
-  <a href="images/references/pack_01_core_essentials/02_CINEMATIC_DRAMA.png"><img src="images/previews/ref-02.webp" alt="CINEMATIC DRAMA" width="48%"></a>
-  <a href="images/references/pack_01_core_essentials/03_MINIMAL_BOLD.png"><img src="images/previews/ref-03.webp" alt="MINIMAL BOLD" width="48%"></a>
-  <a href="images/references/pack_01_core_essentials/04_SURREAL_CONCEPT.png"><img src="images/previews/ref-04.webp" alt="SURREAL CONCEPT" width="48%"></a>
-  <a href="images/references/pack_01_core_essentials/05_RETRO_PRINT.png"><img src="images/previews/ref-05.webp" alt="RETRO PRINT" width="48%"></a>
-  <a href="images/references/pack_01_core_essentials/06_DOCUMENTARY.png"><img src="images/previews/ref-06.webp" alt="DOCUMENTARY" width="48%"></a>
-  <a href="images/references/pack_01_core_essentials/07_EXPERIMENTAL_3D.png"><img src="images/previews/ref-07.webp" alt="EXPERIMENTAL 3D" width="48%"></a>
-  <a href="images/references/pack_01_core_essentials/08_POP_GRAPHIC.png"><img src="images/previews/ref-08.webp" alt="POP GRAPHIC" width="48%"></a>
+  <a href="images/references/FYE-009.png"><img src="images/previews/ref-01.webp" alt="EDITORIAL ILLUSTRATION" width="48%"></a>
+  <a href="images/references/FYE-010.png"><img src="images/previews/ref-02.webp" alt="CINEMATIC DRAMA" width="48%"></a>
+  <a href="images/references/FYE-011.png"><img src="images/previews/ref-03.webp" alt="MINIMAL BOLD" width="48%"></a>
+  <a href="images/references/FYE-012.png"><img src="images/previews/ref-04.webp" alt="SURREAL CONCEPT" width="48%"></a>
+  <a href="images/references/FYE-013.png"><img src="images/previews/ref-05.webp" alt="RETRO PRINT" width="48%"></a>
+  <a href="images/references/FYE-014.png"><img src="images/previews/ref-06.webp" alt="DOCUMENTARY" width="48%"></a>
+  <a href="images/references/FYE-015.png"><img src="images/previews/ref-07.webp" alt="EXPERIMENTAL 3D" width="48%"></a>
+  <a href="images/references/FYE-016.png"><img src="images/previews/ref-08.webp" alt="POP GRAPHIC" width="48%"></a>
 </p>
 
 ### Pack 02 — Design Movements
 
 <p align="center">
-  <a href="images/references/pack_02_design_movements/01_BAUHAUS.png"><img src="images/previews/ref-09.webp" alt="BAUHAUS" width="48%"></a>
-  <a href="images/references/pack_02_design_movements/02_BRUTALISM.png"><img src="images/previews/ref-10.webp" alt="BRUTALISM" width="48%"></a>
-  <a href="images/references/pack_02_design_movements/03_SWISS_STYLE.png"><img src="images/previews/ref-11.webp" alt="SWISS STYLE" width="48%"></a>
-  <a href="images/references/pack_02_design_movements/04_CONSTRUCTIVISM.png"><img src="images/previews/ref-12.webp" alt="CONSTRUCTIVISM" width="48%"></a>
-  <a href="images/references/pack_02_design_movements/05_ART_DECO.png"><img src="images/previews/ref-13.webp" alt="ART DECO" width="48%"></a>
-  <a href="images/references/pack_02_design_movements/06_MEMPHIS.png"><img src="images/previews/ref-14.webp" alt="MEMPHIS" width="48%"></a>
-  <a href="images/references/pack_02_design_movements/07_DE_STIJL.png"><img src="images/previews/ref-15.webp" alt="DE STIJL" width="48%"></a>
-  <a href="images/references/pack_02_design_movements/08_NEW_WAVE.png"><img src="images/previews/ref-16.webp" alt="NEW WAVE" width="48%"></a>
+  <a href="images/references/FYE-017.png"><img src="images/previews/ref-09.webp" alt="BAUHAUS" width="48%"></a>
+  <a href="images/references/FYE-018.png"><img src="images/previews/ref-10.webp" alt="BRUTALISM" width="48%"></a>
+  <a href="images/references/FYE-019.png"><img src="images/previews/ref-11.webp" alt="SWISS STYLE" width="48%"></a>
+  <a href="images/references/FYE-020.png"><img src="images/previews/ref-12.webp" alt="CONSTRUCTIVISM" width="48%"></a>
+  <a href="images/references/FYE-021.png"><img src="images/previews/ref-13.webp" alt="ART DECO" width="48%"></a>
+  <a href="images/references/FYE-022.png"><img src="images/previews/ref-14.webp" alt="MEMPHIS" width="48%"></a>
+  <a href="images/references/FYE-023.png"><img src="images/previews/ref-15.webp" alt="DE STIJL" width="48%"></a>
+  <a href="images/references/FYE-024.png"><img src="images/previews/ref-16.webp" alt="NEW WAVE" width="48%"></a>
 </p>
 
 ### Pack 03 — Artistic Riot
 
 <p align="center">
-  <a href="images/references/pack_03_artistic_riot/01_MIXED_MEDIA_COLLAGE.png"><img src="images/previews/ref-17.webp" alt="MIXED MEDIA COLLAGE" width="48%"></a>
-  <a href="images/references/pack_03_artistic_riot/02_STREET_POSTER.png"><img src="images/previews/ref-18.webp" alt="STREET POSTER" width="48%"></a>
-  <a href="images/references/pack_03_artistic_riot/03_RISOGRAPH_PRINT.png"><img src="images/previews/ref-19.webp" alt="RISOGRAPH PRINT" width="48%"></a>
-  <a href="images/references/pack_03_artistic_riot/04_HAND_DRAWN_SKETCH.png"><img src="images/previews/ref-20.webp" alt="HAND DRAWN SKETCH" width="48%"></a>
+  <a href="images/references/FYE-025.png"><img src="images/previews/ref-17.webp" alt="MIXED MEDIA COLLAGE" width="48%"></a>
+  <a href="images/references/FYE-026.png"><img src="images/previews/ref-18.webp" alt="STREET POSTER" width="48%"></a>
+  <a href="images/references/FYE-027.png"><img src="images/previews/ref-19.webp" alt="RISOGRAPH PRINT" width="48%"></a>
+  <a href="images/references/FYE-028.png"><img src="images/previews/ref-20.webp" alt="HAND DRAWN SKETCH" width="48%"></a>
 </p>
 
 ### Pack 04 — Digital Futures
 
 <p align="center">
-  <a href="images/references/pack_04_digital_futures/01_CYBERPUNK.png"><img src="images/previews/ref-25.webp" alt="CYBERPUNK" width="48%"></a>
-  <a href="images/references/pack_04_digital_futures/02_GLITCH_ART.png"><img src="images/previews/ref-26.webp" alt="GLITCH ART" width="48%"></a>
+  <a href="images/references/FYE-029.png"><img src="images/previews/ref-25.webp" alt="CYBERPUNK" width="48%"></a>
+  <a href="images/references/FYE-030.png"><img src="images/previews/ref-26.webp" alt="GLITCH ART" width="48%"></a>
 </p>
 
 ### Pack 05 — Dark And Luxury
 
 <p align="center">
-  <a href="images/references/pack_05_dark_and_luxury/01_LUXURY_EDITORIAL.png"><img src="images/previews/ref-33.webp" alt="LUXURY EDITORIAL" width="48%"></a>
-  <a href="images/references/pack_05_dark_and_luxury/02_DARK_NOIR.png"><img src="images/previews/ref-34.webp" alt="DARK NOIR" width="48%"></a>
-  <a href="images/references/pack_05_dark_and_luxury/03_HIGH_FASHION_CHROME.png"><img src="images/previews/ref-35.webp" alt="HIGH FASHION CHROME" width="48%"></a>
-  <a href="images/references/pack_05_dark_and_luxury/04_MONOCHROME_RED.png"><img src="images/previews/ref-36.webp" alt="MONOCHROME RED" width="48%"></a>
-  <a href="images/references/pack_05_dark_and_luxury/05_PREMIUM_STILL_LIFE.png"><img src="images/previews/ref-37.webp" alt="PREMIUM STILL LIFE" width="48%"></a>
-  <a href="images/references/pack_05_dark_and_luxury/06_NOIR_TABLOID.png"><img src="images/previews/ref-38.webp" alt="NOIR TABLOID" width="48%"></a>
-  <a href="images/references/pack_05_dark_and_luxury/07_CINEMATIC_NOIR.png"><img src="images/previews/ref-39.webp" alt="CINEMATIC NOIR" width="48%"></a>
-  <a href="images/references/pack_05_dark_and_luxury/08_SYMBOLIC_GOLD.png"><img src="images/previews/ref-40.webp" alt="SYMBOLIC GOLD" width="48%"></a>
+  <a href="images/references/FYE-031.png"><img src="images/previews/ref-33.webp" alt="LUXURY EDITORIAL" width="48%"></a>
+  <a href="images/references/FYE-032.png"><img src="images/previews/ref-34.webp" alt="DARK NOIR" width="48%"></a>
+  <a href="images/references/FYE-033.png"><img src="images/previews/ref-35.webp" alt="HIGH FASHION CHROME" width="48%"></a>
+  <a href="images/references/FYE-034.png"><img src="images/previews/ref-36.webp" alt="MONOCHROME RED" width="48%"></a>
+  <a href="images/references/FYE-035.png"><img src="images/previews/ref-37.webp" alt="PREMIUM STILL LIFE" width="48%"></a>
+  <a href="images/references/FYE-036.png"><img src="images/previews/ref-38.webp" alt="NOIR TABLOID" width="48%"></a>
+  <a href="images/references/FYE-037.png"><img src="images/previews/ref-39.webp" alt="CINEMATIC NOIR" width="48%"></a>
+  <a href="images/references/FYE-038.png"><img src="images/previews/ref-40.webp" alt="SYMBOLIC GOLD" width="48%"></a>
 </p>
 
 ### Pack 06 — Visual Shock
 
 <p align="center">
-  <a href="images/references/pack_06_visual_shock/01_IMPOSSIBLE_MAZE.png"><img src="images/previews/ref-41.webp" alt="IMPOSSIBLE MAZE" width="48%"></a>
-  <a href="images/references/pack_06_visual_shock/04_EMPTY_THRONE.png"><img src="images/previews/ref-44.webp" alt="EMPTY THRONE" width="48%"></a>
-  <a href="images/references/pack_06_visual_shock/07_REVERSE_PERSPECTIVE.png"><img src="images/previews/ref-47.webp" alt="REVERSE PERSPECTIVE" width="48%"></a>
+  <a href="images/references/FYE-039.png"><img src="images/previews/ref-41.webp" alt="IMPOSSIBLE MAZE" width="48%"></a>
+  <a href="images/references/FYE-040.png"><img src="images/previews/ref-44.webp" alt="EMPTY THRONE" width="48%"></a>
+  <a href="images/references/FYE-041.png"><img src="images/previews/ref-47.webp" alt="REVERSE PERSPECTIVE" width="48%"></a>
 </p>
 
 ### Pack 07 — Conceptual Editorial
 
 <p align="center">
-  <a href="images/references/pack_07_conceptual_editorial/01_SURREAL_STIPPLING.png"><img src="images/previews/ref-49.webp" alt="SURREAL STIPPLING" width="48%"></a>
-  <a href="images/references/pack_07_conceptual_editorial/02_GEOMETRIC_EDITORIAL.png"><img src="images/previews/ref-50.webp" alt="GEOMETRIC EDITORIAL" width="48%"></a>
-  <a href="images/references/pack_07_conceptual_editorial/03_VINTAGE_ENGRAVING.png"><img src="images/previews/ref-51.webp" alt="VINTAGE ENGRAVING" width="48%"></a>
-  <a href="images/references/pack_07_conceptual_editorial/04_CONCEPTUAL_COLLAGE.png"><img src="images/previews/ref-52.webp" alt="CONCEPTUAL COLLAGE" width="48%"></a>
-  <a href="images/references/pack_07_conceptual_editorial/05_SYMBOLIC_SURREALISM.png"><img src="images/previews/ref-53.webp" alt="SYMBOLIC SURREALISM" width="48%"></a>
-  <a href="images/references/pack_07_conceptual_editorial/06_ORBITAL_ABSTRACTION.png"><img src="images/previews/ref-54.webp" alt="ORBITAL ABSTRACTION" width="48%"></a>
-  <a href="images/references/pack_07_conceptual_editorial/07_MODERNIST_GEOMETRY.png"><img src="images/previews/ref-55.webp" alt="MODERNIST GEOMETRY" width="48%"></a>
-  <a href="images/references/pack_07_conceptual_editorial/08_BOTANICAL_DUOTONE.png"><img src="images/previews/ref-56.webp" alt="BOTANICAL DUOTONE" width="48%"></a>
+  <a href="images/references/FYE-042.png"><img src="images/previews/ref-49.webp" alt="SURREAL STIPPLING" width="48%"></a>
+  <a href="images/references/FYE-043.png"><img src="images/previews/ref-50.webp" alt="GEOMETRIC EDITORIAL" width="48%"></a>
+  <a href="images/references/FYE-044.png"><img src="images/previews/ref-51.webp" alt="VINTAGE ENGRAVING" width="48%"></a>
+  <a href="images/references/FYE-045.png"><img src="images/previews/ref-52.webp" alt="CONCEPTUAL COLLAGE" width="48%"></a>
+  <a href="images/references/FYE-046.png"><img src="images/previews/ref-53.webp" alt="SYMBOLIC SURREALISM" width="48%"></a>
+  <a href="images/references/FYE-047.png"><img src="images/previews/ref-54.webp" alt="ORBITAL ABSTRACTION" width="48%"></a>
+  <a href="images/references/FYE-048.png"><img src="images/previews/ref-55.webp" alt="MODERNIST GEOMETRY" width="48%"></a>
+  <a href="images/references/FYE-049.png"><img src="images/previews/ref-56.webp" alt="BOTANICAL DUOTONE" width="48%"></a>
 </p>
 
 ### Pack 08 — Text Standard References
 
 <p align="center">
-  <a href="images/references/pack_08_text_standard_references/01_COSMIC_MONOLITH_TEXT_THUMBNAIL.png"><img src="images/previews/ref-57.webp" alt="COSMIC MONOLITH" width="48%"></a>
-  <a href="images/references/pack_08_text_standard_references/02_GRAPHIC_PROFILE_TRIPTYCH_TEXT_THUMBNAIL.png"><img src="images/previews/ref-58.webp" alt="GRAPHIC PROFILE TRIPTYCH" width="48%"></a>
-  <a href="images/references/pack_08_text_standard_references/03_PORTAL_ASCENSION_TEXT_THUMBNAIL.png"><img src="images/previews/ref-59.webp" alt="PORTAL ASCENSION" width="48%"></a>
-  <a href="images/references/pack_08_text_standard_references/04_SURREAL_STATUE_LANDSCAPE_TEXT_THUMBNAIL.png"><img src="images/previews/ref-60.webp" alt="SURREAL STATUE LANDSCAPE" width="48%"></a>
-  <a href="images/references/pack_08_text_standard_references/05_POP_SURREAL_SYMBOLIC_TEXT_THUMBNAIL.png"><img src="images/previews/ref-61.webp" alt="POP SURREAL SYMBOLIC" width="48%"></a>
-  <a href="images/references/pack_08_text_standard_references/06_PATTERNED_AI_COLLAGE_TEXT_THUMBNAIL.png"><img src="images/previews/ref-62.webp" alt="PATTERNED AI COLLAGE" width="48%"></a>
-  <a href="images/references/pack_08_text_standard_references/07_NOIR_STIPPLE_TEXT_THUMBNAIL.png"><img src="images/previews/ref-63.webp" alt="NOIR STIPPLE" width="48%"></a>
-  <a href="images/references/pack_08_text_standard_references/08_FLAT_VECTOR_CREATOR_TEXT_THUMBNAIL.png"><img src="images/previews/ref-64.webp" alt="FLAT VECTOR CREATOR" width="48%"></a>
+  <a href="images/references/FYE-050.png"><img src="images/previews/ref-57.webp" alt="COSMIC MONOLITH" width="48%"></a>
+  <a href="images/references/FYE-051.png"><img src="images/previews/ref-58.webp" alt="GRAPHIC PROFILE TRIPTYCH" width="48%"></a>
+  <a href="images/references/FYE-052.png"><img src="images/previews/ref-59.webp" alt="PORTAL ASCENSION" width="48%"></a>
+  <a href="images/references/FYE-053.png"><img src="images/previews/ref-60.webp" alt="SURREAL STATUE LANDSCAPE" width="48%"></a>
+  <a href="images/references/FYE-054.png"><img src="images/previews/ref-61.webp" alt="POP SURREAL SYMBOLIC" width="48%"></a>
+  <a href="images/references/FYE-055.png"><img src="images/previews/ref-62.webp" alt="PATTERNED AI COLLAGE" width="48%"></a>
+  <a href="images/references/FYE-056.png"><img src="images/previews/ref-63.webp" alt="NOIR STIPPLE" width="48%"></a>
+  <a href="images/references/FYE-057.png"><img src="images/previews/ref-64.webp" alt="FLAT VECTOR CREATOR" width="48%"></a>
 </p>
 
 ---
