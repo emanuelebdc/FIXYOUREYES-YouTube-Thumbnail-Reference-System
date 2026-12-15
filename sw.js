@@ -1,10 +1,10 @@
-const CACHE_NAME = 'fixyoureyes-v2026-colors-v13';
+const CACHE_NAME = 'fixyoureyes-v2026-shuffle-v1';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
   './manifest.webmanifest',
   './css/style.css?v=2026_colors_v13',
-  './js/app.js?v=2026_colors_v13',
+  './js/app.js?v=2026_shuffle_v1',
   './js/data.js?v=2026_colors_v13',
   './icons/icon-192.png',
   './icons/icon-512.png',
