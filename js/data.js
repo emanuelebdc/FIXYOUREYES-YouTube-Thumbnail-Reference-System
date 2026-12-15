@@ -47,7 +47,8 @@ window.VAULT_DATA = {
         "Create a distinct 16:9 composition about [TOPIC] using High-contrast editorial serif. Retain the reference’s visual language and color discipline, while inventing an original subject and arrangement. Use only [HEADLINE].",
         "Invent a visual metaphor for [TOPIC] inspired by this reference. Use high-contrast editorial serif and a asymmetric text panel / monumental architecture approach. Keep the image and headline in deliberate visual tension, with ample margins. Output one 16:9 image only."
       ],
-      "gitSha": "ade6d87ce5440b903c42882ea6020226cde9f338"
+      "gitSha": "ade6d87ce5440b903c42882ea6020226cde9f338",
+      "preview": "images/previews/ref-65.webp"
     },
     {
       "id": "ref-66",
@@ -90,7 +91,8 @@ window.VAULT_DATA = {
         "Create a distinct 16:9 composition about [TOPIC] using Heavy italic display sans. Retain the reference’s visual language and color discipline, while inventing an original subject and arrangement. Use only [HEADLINE].",
         "Invent a visual metaphor for [TOPIC] inspired by this reference. Use heavy italic display sans and a central portrait / layered headline approach. Keep the image and headline in deliberate visual tension, with ample margins. Output one 16:9 image only."
       ],
-      "gitSha": "46c96bdfaeb8f74cb482dc3c7843bcdcd814c52f"
+      "gitSha": "46c96bdfaeb8f74cb482dc3c7843bcdcd814c52f",
+      "preview": "images/previews/ref-66.webp"
     },
     {
       "id": "ref-67",
@@ -133,7 +135,8 @@ window.VAULT_DATA = {
         "Create a distinct 16:9 composition about [TOPIC] using Distressed condensed display. Retain the reference’s visual language and color discipline, while inventing an original subject and arrangement. Use only [HEADLINE].",
         "Invent a visual metaphor for [TOPIC] inspired by this reference. Use distressed condensed display and a diagonal type / hand-inked landscape approach. Keep the image and headline in deliberate visual tension, with ample margins. Output one 16:9 image only."
       ],
-      "gitSha": "50abc384066f0d5eb89ddd963bcbbd1ce5007c6c"
+      "gitSha": "50abc384066f0d5eb89ddd963bcbbd1ce5007c6c",
+      "preview": "images/previews/ref-67.webp"
     },
     {
       "id": "ref-68",
@@ -176,7 +179,8 @@ window.VAULT_DATA = {
         "Create a distinct 16:9 composition about [TOPIC] using Art Deco-inspired condensed lettering. Retain the reference’s visual language and color discipline, while inventing an original subject and arrangement. Use only [HEADLINE].",
         "Invent a visual metaphor for [TOPIC] inspired by this reference. Use art deco-inspired condensed lettering and a geometric profile / asymmetric editorial block approach. Keep the image and headline in deliberate visual tension, with ample margins. Output one 16:9 image only."
       ],
-      "gitSha": "537c6c7afa5e677d1c44d86bd1dae205eb787608"
+      "gitSha": "537c6c7afa5e677d1c44d86bd1dae205eb787608",
+      "preview": "images/previews/ref-68.webp"
     },
     {
       "id": "ref-69",
@@ -219,7 +223,8 @@ window.VAULT_DATA = {
         "Create a distinct 16:9 composition about [TOPIC] using High-contrast fine serif. Retain the reference’s visual language and color discipline, while inventing an original subject and arrangement. Use only [HEADLINE].",
         "Invent a visual metaphor for [TOPIC] inspired by this reference. Use high-contrast fine serif and a horizontal ink canopy / split text and figure approach. Keep the image and headline in deliberate visual tension, with ample margins. Output one 16:9 image only."
       ],
-      "gitSha": "ce541408663c288efcf8f22b57ab36dc3a03e7ef"
+      "gitSha": "ce541408663c288efcf8f22b57ab36dc3a03e7ef",
+      "preview": "images/previews/ref-69.webp"
     },
     {
       "id": "ref-70",
@@ -262,7 +267,8 @@ window.VAULT_DATA = {
         "Create a distinct 16:9 composition about [TOPIC] using Slab serif and condensed sans. Retain the reference’s visual language and color discipline, while inventing an original subject and arrangement. Use only [HEADLINE].",
         "Invent a visual metaphor for [TOPIC] inspired by this reference. Use slab serif and condensed sans and a narrative scene / large typographic hierarchy approach. Keep the image and headline in deliberate visual tension, with ample margins. Output one 16:9 image only."
       ],
-      "gitSha": "9e2ef17d0cf303448fcb6b7f84c9dcd843a0adbc"
+      "gitSha": "9e2ef17d0cf303448fcb6b7f84c9dcd843a0adbc",
+      "preview": "images/previews/ref-70.webp"
     },
     {
       "id": "ref-71",
@@ -305,7 +311,8 @@ window.VAULT_DATA = {
         "Create a distinct 16:9 composition about [TOPIC] using High-contrast roman and italic display serif. Retain the reference’s visual language and color discipline, while inventing an original subject and arrangement. Use only [HEADLINE].",
         "Invent a visual metaphor for [TOPIC] inspired by this reference. Use high-contrast roman and italic display serif and a large editorial title at left / surreal book landscape at right approach. Keep the image and headline in deliberate visual tension, with ample margins. Output one 16:9 image only."
       ],
-      "gitSha": "2898a637a364304739780cf2974be20bbd41c28c"
+      "gitSha": "2898a637a364304739780cf2974be20bbd41c28c",
+      "preview": "images/previews/ref-71.webp"
     },
     {
       "id": "ref-72",
@@ -348,7 +355,8 @@ window.VAULT_DATA = {
         "Create a distinct 16:9 composition about [TOPIC] using Expressive handwritten brush script. Retain the reference’s visual language and color discipline, while inventing an original subject and arrangement. Use only [HEADLINE].",
         "Invent a visual metaphor for [TOPIC] inspired by this reference. Use expressive handwritten brush script and a large script at left / small human dialogue at right, yellow negative space approach. Keep the image and headline in deliberate visual tension, with ample margins. Output one 16:9 image only."
       ],
-      "gitSha": "7f2748b3501b0667a38aed02377a842530f1d0ad"
+      "gitSha": "7f2748b3501b0667a38aed02377a842530f1d0ad",
+      "preview": "images/previews/ref-72.webp"
     },
     {
       "id": "ref-01",
@@ -385,7 +393,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-01.webp"
     },
     {
       "id": "ref-02",
@@ -422,7 +431,8 @@ window.VAULT_DATA = {
         "Dramatic thriller film aesthetic about [TOPIC]. Heavy atmospheric smoke, razor-sharp edge lighting, dark cinematic palette inspired by the attached image.",
         "Cinematic documentary still for [TOPIC]: recreate the realistic cinematic lighting, skin texture, and emotional visual depth from the attached reference.",
         "High-drama cinematic visual representing [TOPIC]: extreme contrast between key light and deep shadows, exact color saturation and lens geometry from reference."
-      ]
+      ],
+      "preview": "images/previews/ref-02.webp"
     },
     {
       "id": "ref-03",
@@ -459,7 +469,8 @@ window.VAULT_DATA = {
         "Creator gesture with dramatic negative space, strictly following the color blocking and stark graphic simplicity of the attached reference. Topic: [TOPIC].",
         "Radical minimalism: isolate the core concept of [TOPIC] using the exact palette, framing, and sharp brutalist aesthetic of the attached reference.",
         "Ultra-clean graphic thumbnail about [TOPIC]: bold monochrome backdrop with one vivid accent color, matching the composition of the reference image."
-      ]
+      ],
+      "preview": "images/previews/ref-03.webp"
     },
     {
       "id": "ref-04",
@@ -496,7 +507,8 @@ window.VAULT_DATA = {
         "Mind-bending surreal landscape about [TOPIC]: dreamlike architecture, cinematic sky, poetic juxtaposition matching the attached reference image.",
         "Symbolic surrealism: translate [TOPIC] into an enigmatic, intriguing visual hook with the exact lighting and painted realism of the reference.",
         "Dream-logic visual hook for [TOPIC]: floating elements, impossible perspectives, and uncanny lighting calibrated to the attached reference."
-      ]
+      ],
+      "preview": "images/previews/ref-04.webp"
     },
     {
       "id": "ref-05",
@@ -533,7 +545,8 @@ window.VAULT_DATA = {
         "Retro graphic poster style for [TOPIC]: vintage typography-ready layout, warm analog colors, distressed ink stamps matching the attached reference.",
         "Nostalgic analog visual hook for [TOPIC]: warm nostalgic color grading, authentic CRT or film grain, bold graphic shapes inspired by the reference.",
         "Vintage newsprint and screenprint collage for [TOPIC], matching the exact chromatic texture and ink density of the reference image."
-      ]
+      ],
+      "preview": "images/previews/ref-05.webp"
     },
     {
       "id": "ref-06",
@@ -570,7 +583,8 @@ window.VAULT_DATA = {
         "Dramatic thriller film aesthetic about [TOPIC]. Heavy atmospheric smoke, razor-sharp edge lighting, dark cinematic palette inspired by the attached image.",
         "Cinematic documentary still for [TOPIC]: recreate the realistic cinematic lighting, skin texture, and emotional visual depth from the attached reference.",
         "High-drama cinematic visual representing [TOPIC]: extreme contrast between key light and deep shadows, exact color saturation and lens geometry from reference."
-      ]
+      ],
+      "preview": "images/previews/ref-06.webp"
     },
     {
       "id": "ref-07",
@@ -607,7 +621,8 @@ window.VAULT_DATA = {
         "Glitch-art and digital maximalism for [TOPIC]: chromatic aberration, data distortion, glowing wireframes calibrated to the attached reference.",
         "Isometric 3D technological concept about [TOPIC]: technical blueprint overlay, volumetric neon lasers, clean dark backdrop from reference.",
         "High-tech visual hook for [TOPIC]: holographic interfaces, dark matte materials, and glowing geometric diagrams inspired by the reference."
-      ]
+      ],
+      "preview": "images/previews/ref-07.webp"
     },
     {
       "id": "ref-08",
@@ -644,7 +659,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-08.webp"
     },
     {
       "id": "ref-09",
@@ -681,7 +697,8 @@ window.VAULT_DATA = {
         "Creator portrait integrated into Swiss/Bauhaus geometric grids, using the exact color balance and sharp non-rounded geometry from the reference.",
         "De Stijl / Modernist composition representing [TOPIC]: pure primary blocks, crisp dividing lines, and intense visual order inspired by reference.",
         "Architectural visual order for [TOPIC]: strict geometric hierarchy, primary color accents, immaculate modernism from attached reference."
-      ]
+      ],
+      "preview": "images/previews/ref-09.webp"
     },
     {
       "id": "ref-10",
@@ -718,7 +735,8 @@ window.VAULT_DATA = {
         "Creator portrait integrated into Swiss/Bauhaus geometric grids, using the exact color balance and sharp non-rounded geometry from the reference.",
         "De Stijl / Modernist composition representing [TOPIC]: pure primary blocks, crisp dividing lines, and intense visual order inspired by reference.",
         "Architectural visual order for [TOPIC]: strict geometric hierarchy, primary color accents, immaculate modernism from attached reference."
-      ]
+      ],
+      "preview": "images/previews/ref-10.webp"
     },
     {
       "id": "ref-11",
@@ -755,7 +773,8 @@ window.VAULT_DATA = {
         "Creator gesture with dramatic negative space, strictly following the color blocking and stark graphic simplicity of the attached reference. Topic: [TOPIC].",
         "Radical minimalism: isolate the core concept of [TOPIC] using the exact palette, framing, and sharp brutalist aesthetic of the attached reference.",
         "Ultra-clean graphic thumbnail about [TOPIC]: bold monochrome backdrop with one vivid accent color, matching the composition of the reference image."
-      ]
+      ],
+      "preview": "images/previews/ref-11.webp"
     },
     {
       "id": "ref-12",
@@ -792,7 +811,8 @@ window.VAULT_DATA = {
         "Creator portrait integrated into Swiss/Bauhaus geometric grids, using the exact color balance and sharp non-rounded geometry from the reference.",
         "De Stijl / Modernist composition representing [TOPIC]: pure primary blocks, crisp dividing lines, and intense visual order inspired by reference.",
         "Architectural visual order for [TOPIC]: strict geometric hierarchy, primary color accents, immaculate modernism from attached reference."
-      ]
+      ],
+      "preview": "images/previews/ref-12.webp"
     },
     {
       "id": "ref-13",
@@ -829,7 +849,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-13.webp"
     },
     {
       "id": "ref-14",
@@ -866,7 +887,8 @@ window.VAULT_DATA = {
         "Creator portrait integrated into Swiss/Bauhaus geometric grids, using the exact color balance and sharp non-rounded geometry from the reference.",
         "De Stijl / Modernist composition representing [TOPIC]: pure primary blocks, crisp dividing lines, and intense visual order inspired by reference.",
         "Architectural visual order for [TOPIC]: strict geometric hierarchy, primary color accents, immaculate modernism from attached reference."
-      ]
+      ],
+      "preview": "images/previews/ref-14.webp"
     },
     {
       "id": "ref-15",
@@ -903,7 +925,8 @@ window.VAULT_DATA = {
         "Creator portrait integrated into Swiss/Bauhaus geometric grids, using the exact color balance and sharp non-rounded geometry from the reference.",
         "De Stijl / Modernist composition representing [TOPIC]: pure primary blocks, crisp dividing lines, and intense visual order inspired by reference.",
         "Architectural visual order for [TOPIC]: strict geometric hierarchy, primary color accents, immaculate modernism from attached reference."
-      ]
+      ],
+      "preview": "images/previews/ref-15.webp"
     },
     {
       "id": "ref-16",
@@ -940,7 +963,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-16.webp"
     },
     {
       "id": "ref-17",
@@ -977,7 +1001,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-17.webp"
     },
     {
       "id": "ref-18",
@@ -1014,7 +1039,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-18.webp"
     },
     {
       "id": "ref-19",
@@ -1051,7 +1077,8 @@ window.VAULT_DATA = {
         "Retro graphic poster style for [TOPIC]: vintage typography-ready layout, warm analog colors, distressed ink stamps matching the attached reference.",
         "Nostalgic analog visual hook for [TOPIC]: warm nostalgic color grading, authentic CRT or film grain, bold graphic shapes inspired by the reference.",
         "Vintage newsprint and screenprint collage for [TOPIC], matching the exact chromatic texture and ink density of the reference image."
-      ]
+      ],
+      "preview": "images/previews/ref-19.webp"
     },
     {
       "id": "ref-20",
@@ -1088,7 +1115,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-20.webp"
     },
     {
       "id": "ref-21",
@@ -1125,7 +1153,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-21.webp"
     },
     {
       "id": "ref-22",
@@ -1162,7 +1191,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-22.webp"
     },
     {
       "id": "ref-23",
@@ -1199,7 +1229,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-23.webp"
     },
     {
       "id": "ref-24",
@@ -1236,7 +1267,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-24.webp"
     },
     {
       "id": "ref-25",
@@ -1273,7 +1305,8 @@ window.VAULT_DATA = {
         "Glitch-art and digital maximalism for [TOPIC]: chromatic aberration, data distortion, glowing wireframes calibrated to the attached reference.",
         "Isometric 3D technological concept about [TOPIC]: technical blueprint overlay, volumetric neon lasers, clean dark backdrop from reference.",
         "High-tech visual hook for [TOPIC]: holographic interfaces, dark matte materials, and glowing geometric diagrams inspired by the reference."
-      ]
+      ],
+      "preview": "images/previews/ref-25.webp"
     },
     {
       "id": "ref-26",
@@ -1310,7 +1343,8 @@ window.VAULT_DATA = {
         "Glitch-art and digital maximalism for [TOPIC]: chromatic aberration, data distortion, glowing wireframes calibrated to the attached reference.",
         "Isometric 3D technological concept about [TOPIC]: technical blueprint overlay, volumetric neon lasers, clean dark backdrop from reference.",
         "High-tech visual hook for [TOPIC]: holographic interfaces, dark matte materials, and glowing geometric diagrams inspired by the reference."
-      ]
+      ],
+      "preview": "images/previews/ref-26.webp"
     },
     {
       "id": "ref-27",
@@ -1347,7 +1381,8 @@ window.VAULT_DATA = {
         "Retro graphic poster style for [TOPIC]: vintage typography-ready layout, warm analog colors, distressed ink stamps matching the attached reference.",
         "Nostalgic analog visual hook for [TOPIC]: warm nostalgic color grading, authentic CRT or film grain, bold graphic shapes inspired by the reference.",
         "Vintage newsprint and screenprint collage for [TOPIC], matching the exact chromatic texture and ink density of the reference image."
-      ]
+      ],
+      "preview": "images/previews/ref-27.webp"
     },
     {
       "id": "ref-28",
@@ -1384,7 +1419,8 @@ window.VAULT_DATA = {
         "Glitch-art and digital maximalism for [TOPIC]: chromatic aberration, data distortion, glowing wireframes calibrated to the attached reference.",
         "Isometric 3D technological concept about [TOPIC]: technical blueprint overlay, volumetric neon lasers, clean dark backdrop from reference.",
         "High-tech visual hook for [TOPIC]: holographic interfaces, dark matte materials, and glowing geometric diagrams inspired by the reference."
-      ]
+      ],
+      "preview": "images/previews/ref-28.webp"
     },
     {
       "id": "ref-29",
@@ -1421,7 +1457,8 @@ window.VAULT_DATA = {
         "Retro graphic poster style for [TOPIC]: vintage typography-ready layout, warm analog colors, distressed ink stamps matching the attached reference.",
         "Nostalgic analog visual hook for [TOPIC]: warm nostalgic color grading, authentic CRT or film grain, bold graphic shapes inspired by the reference.",
         "Vintage newsprint and screenprint collage for [TOPIC], matching the exact chromatic texture and ink density of the reference image."
-      ]
+      ],
+      "preview": "images/previews/ref-29.webp"
     },
     {
       "id": "ref-30",
@@ -1458,7 +1495,8 @@ window.VAULT_DATA = {
         "Glitch-art and digital maximalism for [TOPIC]: chromatic aberration, data distortion, glowing wireframes calibrated to the attached reference.",
         "Isometric 3D technological concept about [TOPIC]: technical blueprint overlay, volumetric neon lasers, clean dark backdrop from reference.",
         "High-tech visual hook for [TOPIC]: holographic interfaces, dark matte materials, and glowing geometric diagrams inspired by the reference."
-      ]
+      ],
+      "preview": "images/previews/ref-30.webp"
     },
     {
       "id": "ref-31",
@@ -1495,7 +1533,8 @@ window.VAULT_DATA = {
         "Glitch-art and digital maximalism for [TOPIC]: chromatic aberration, data distortion, glowing wireframes calibrated to the attached reference.",
         "Isometric 3D technological concept about [TOPIC]: technical blueprint overlay, volumetric neon lasers, clean dark backdrop from reference.",
         "High-tech visual hook for [TOPIC]: holographic interfaces, dark matte materials, and glowing geometric diagrams inspired by the reference."
-      ]
+      ],
+      "preview": "images/previews/ref-31.webp"
     },
     {
       "id": "ref-32",
@@ -1532,7 +1571,8 @@ window.VAULT_DATA = {
         "Glitch-art and digital maximalism for [TOPIC]: chromatic aberration, data distortion, glowing wireframes calibrated to the attached reference.",
         "Isometric 3D technological concept about [TOPIC]: technical blueprint overlay, volumetric neon lasers, clean dark backdrop from reference.",
         "High-tech visual hook for [TOPIC]: holographic interfaces, dark matte materials, and glowing geometric diagrams inspired by the reference."
-      ]
+      ],
+      "preview": "images/previews/ref-32.webp"
     },
     {
       "id": "ref-33",
@@ -1569,7 +1609,8 @@ window.VAULT_DATA = {
         "Premium still-life concept representing [TOPIC]: reflective dark liquid, chrome sculptural shapes, ultra-sophisticated contrast from reference.",
         "Symbolic gold and deep noir aesthetic for [TOPIC]: high-status visual cues, deep shadows, and luminous metallic focal points from reference.",
         "Cinematic noir visual for [TOPIC]: Venetian blind shadows, dramatic smoke, monochrome with a single piercing color accent matching reference."
-      ]
+      ],
+      "preview": "images/previews/ref-33.webp"
     },
     {
       "id": "ref-34",
@@ -1606,7 +1647,8 @@ window.VAULT_DATA = {
         "Dramatic thriller film aesthetic about [TOPIC]. Heavy atmospheric smoke, razor-sharp edge lighting, dark cinematic palette inspired by the attached image.",
         "Cinematic documentary still for [TOPIC]: recreate the realistic cinematic lighting, skin texture, and emotional visual depth from the attached reference.",
         "High-drama cinematic visual representing [TOPIC]: extreme contrast between key light and deep shadows, exact color saturation and lens geometry from reference."
-      ]
+      ],
+      "preview": "images/previews/ref-34.webp"
     },
     {
       "id": "ref-35",
@@ -1643,7 +1685,8 @@ window.VAULT_DATA = {
         "Premium still-life concept representing [TOPIC]: reflective dark liquid, chrome sculptural shapes, ultra-sophisticated contrast from reference.",
         "Symbolic gold and deep noir aesthetic for [TOPIC]: high-status visual cues, deep shadows, and luminous metallic focal points from reference.",
         "Cinematic noir visual for [TOPIC]: Venetian blind shadows, dramatic smoke, monochrome with a single piercing color accent matching reference."
-      ]
+      ],
+      "preview": "images/previews/ref-35.webp"
     },
     {
       "id": "ref-36",
@@ -1680,7 +1723,8 @@ window.VAULT_DATA = {
         "Premium still-life concept representing [TOPIC]: reflective dark liquid, chrome sculptural shapes, ultra-sophisticated contrast from reference.",
         "Symbolic gold and deep noir aesthetic for [TOPIC]: high-status visual cues, deep shadows, and luminous metallic focal points from reference.",
         "Cinematic noir visual for [TOPIC]: Venetian blind shadows, dramatic smoke, monochrome with a single piercing color accent matching reference."
-      ]
+      ],
+      "preview": "images/previews/ref-36.webp"
     },
     {
       "id": "ref-37",
@@ -1717,7 +1761,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-37.webp"
     },
     {
       "id": "ref-38",
@@ -1754,7 +1799,8 @@ window.VAULT_DATA = {
         "Dramatic thriller film aesthetic about [TOPIC]. Heavy atmospheric smoke, razor-sharp edge lighting, dark cinematic palette inspired by the attached image.",
         "Cinematic documentary still for [TOPIC]: recreate the realistic cinematic lighting, skin texture, and emotional visual depth from the attached reference.",
         "High-drama cinematic visual representing [TOPIC]: extreme contrast between key light and deep shadows, exact color saturation and lens geometry from reference."
-      ]
+      ],
+      "preview": "images/previews/ref-38.webp"
     },
     {
       "id": "ref-39",
@@ -1791,7 +1837,8 @@ window.VAULT_DATA = {
         "Dramatic thriller film aesthetic about [TOPIC]. Heavy atmospheric smoke, razor-sharp edge lighting, dark cinematic palette inspired by the attached image.",
         "Cinematic documentary still for [TOPIC]: recreate the realistic cinematic lighting, skin texture, and emotional visual depth from the attached reference.",
         "High-drama cinematic visual representing [TOPIC]: extreme contrast between key light and deep shadows, exact color saturation and lens geometry from reference."
-      ]
+      ],
+      "preview": "images/previews/ref-39.webp"
     },
     {
       "id": "ref-40",
@@ -1828,7 +1875,8 @@ window.VAULT_DATA = {
         "Premium still-life concept representing [TOPIC]: reflective dark liquid, chrome sculptural shapes, ultra-sophisticated contrast from reference.",
         "Symbolic gold and deep noir aesthetic for [TOPIC]: high-status visual cues, deep shadows, and luminous metallic focal points from reference.",
         "Cinematic noir visual for [TOPIC]: Venetian blind shadows, dramatic smoke, monochrome with a single piercing color accent matching reference."
-      ]
+      ],
+      "preview": "images/previews/ref-40.webp"
     },
     {
       "id": "ref-41",
@@ -1865,7 +1913,8 @@ window.VAULT_DATA = {
         "Mind-bending surreal landscape about [TOPIC]: dreamlike architecture, cinematic sky, poetic juxtaposition matching the attached reference image.",
         "Symbolic surrealism: translate [TOPIC] into an enigmatic, intriguing visual hook with the exact lighting and painted realism of the reference.",
         "Dream-logic visual hook for [TOPIC]: floating elements, impossible perspectives, and uncanny lighting calibrated to the attached reference."
-      ]
+      ],
+      "preview": "images/previews/ref-41.webp"
     },
     {
       "id": "ref-42",
@@ -1902,7 +1951,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-42.webp"
     },
     {
       "id": "ref-43",
@@ -1939,7 +1989,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-43.webp"
     },
     {
       "id": "ref-44",
@@ -1976,7 +2027,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-44.webp"
     },
     {
       "id": "ref-45",
@@ -2013,7 +2065,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-45.webp"
     },
     {
       "id": "ref-46",
@@ -2050,7 +2103,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-46.webp"
     },
     {
       "id": "ref-47",
@@ -2087,7 +2141,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-47.webp"
     },
     {
       "id": "ref-48",
@@ -2124,7 +2179,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-48.webp"
     },
     {
       "id": "ref-49",
@@ -2161,7 +2217,8 @@ window.VAULT_DATA = {
         "Mind-bending surreal landscape about [TOPIC]: dreamlike architecture, cinematic sky, poetic juxtaposition matching the attached reference image.",
         "Symbolic surrealism: translate [TOPIC] into an enigmatic, intriguing visual hook with the exact lighting and painted realism of the reference.",
         "Dream-logic visual hook for [TOPIC]: floating elements, impossible perspectives, and uncanny lighting calibrated to the attached reference."
-      ]
+      ],
+      "preview": "images/previews/ref-49.webp"
     },
     {
       "id": "ref-50",
@@ -2198,7 +2255,8 @@ window.VAULT_DATA = {
         "Creator portrait integrated into Swiss/Bauhaus geometric grids, using the exact color balance and sharp non-rounded geometry from the reference.",
         "De Stijl / Modernist composition representing [TOPIC]: pure primary blocks, crisp dividing lines, and intense visual order inspired by reference.",
         "Architectural visual order for [TOPIC]: strict geometric hierarchy, primary color accents, immaculate modernism from attached reference."
-      ]
+      ],
+      "preview": "images/previews/ref-50.webp"
     },
     {
       "id": "ref-51",
@@ -2235,7 +2293,8 @@ window.VAULT_DATA = {
         "Retro graphic poster style for [TOPIC]: vintage typography-ready layout, warm analog colors, distressed ink stamps matching the attached reference.",
         "Nostalgic analog visual hook for [TOPIC]: warm nostalgic color grading, authentic CRT or film grain, bold graphic shapes inspired by the reference.",
         "Vintage newsprint and screenprint collage for [TOPIC], matching the exact chromatic texture and ink density of the reference image."
-      ]
+      ],
+      "preview": "images/previews/ref-51.webp"
     },
     {
       "id": "ref-52",
@@ -2272,7 +2331,8 @@ window.VAULT_DATA = {
         "Mind-bending surreal landscape about [TOPIC]: dreamlike architecture, cinematic sky, poetic juxtaposition matching the attached reference image.",
         "Symbolic surrealism: translate [TOPIC] into an enigmatic, intriguing visual hook with the exact lighting and painted realism of the reference.",
         "Dream-logic visual hook for [TOPIC]: floating elements, impossible perspectives, and uncanny lighting calibrated to the attached reference."
-      ]
+      ],
+      "preview": "images/previews/ref-52.webp"
     },
     {
       "id": "ref-53",
@@ -2309,7 +2369,8 @@ window.VAULT_DATA = {
         "Mind-bending surreal landscape about [TOPIC]: dreamlike architecture, cinematic sky, poetic juxtaposition matching the attached reference image.",
         "Symbolic surrealism: translate [TOPIC] into an enigmatic, intriguing visual hook with the exact lighting and painted realism of the reference.",
         "Dream-logic visual hook for [TOPIC]: floating elements, impossible perspectives, and uncanny lighting calibrated to the attached reference."
-      ]
+      ],
+      "preview": "images/previews/ref-53.webp"
     },
     {
       "id": "ref-54",
@@ -2346,7 +2407,8 @@ window.VAULT_DATA = {
         "Mind-bending surreal landscape about [TOPIC]: dreamlike architecture, cinematic sky, poetic juxtaposition matching the attached reference image.",
         "Symbolic surrealism: translate [TOPIC] into an enigmatic, intriguing visual hook with the exact lighting and painted realism of the reference.",
         "Dream-logic visual hook for [TOPIC]: floating elements, impossible perspectives, and uncanny lighting calibrated to the attached reference."
-      ]
+      ],
+      "preview": "images/previews/ref-54.webp"
     },
     {
       "id": "ref-55",
@@ -2383,7 +2445,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-55.webp"
     },
     {
       "id": "ref-56",
@@ -2420,7 +2483,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-56.webp"
     },
     {
       "id": "ref-57",
@@ -2457,7 +2521,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-57.webp"
     },
     {
       "id": "ref-58",
@@ -2494,7 +2559,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-58.webp"
     },
     {
       "id": "ref-59",
@@ -2531,7 +2597,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-59.webp"
     },
     {
       "id": "ref-60",
@@ -2568,7 +2635,8 @@ window.VAULT_DATA = {
         "Mind-bending surreal landscape about [TOPIC]: dreamlike architecture, cinematic sky, poetic juxtaposition matching the attached reference image.",
         "Symbolic surrealism: translate [TOPIC] into an enigmatic, intriguing visual hook with the exact lighting and painted realism of the reference.",
         "Dream-logic visual hook for [TOPIC]: floating elements, impossible perspectives, and uncanny lighting calibrated to the attached reference."
-      ]
+      ],
+      "preview": "images/previews/ref-60.webp"
     },
     {
       "id": "ref-61",
@@ -2605,7 +2673,8 @@ window.VAULT_DATA = {
         "Mind-bending surreal landscape about [TOPIC]: dreamlike architecture, cinematic sky, poetic juxtaposition matching the attached reference image.",
         "Symbolic surrealism: translate [TOPIC] into an enigmatic, intriguing visual hook with the exact lighting and painted realism of the reference.",
         "Dream-logic visual hook for [TOPIC]: floating elements, impossible perspectives, and uncanny lighting calibrated to the attached reference."
-      ]
+      ],
+      "preview": "images/previews/ref-61.webp"
     },
     {
       "id": "ref-62",
@@ -2642,7 +2711,8 @@ window.VAULT_DATA = {
         "Conceptual editorial illustration for [TOPIC]: replicate the precise vector-painted balance, textured ink overlays, and clean negative space of the attached reference image.",
         "Recreate this exact magazine-cover aesthetic for a thumbnail about [TOPIC]. Sharp linework, muted sophisticated palette, emotive facial expressions from reference.",
         "Reinterpret the attached visual language into an editorial story about [TOPIC]. Handcrafted feel, high-contrast lighting, no text artifacts."
-      ]
+      ],
+      "preview": "images/previews/ref-62.webp"
     },
     {
       "id": "ref-63",
@@ -2679,7 +2749,8 @@ window.VAULT_DATA = {
         "Dramatic thriller film aesthetic about [TOPIC]. Heavy atmospheric smoke, razor-sharp edge lighting, dark cinematic palette inspired by the attached image.",
         "Cinematic documentary still for [TOPIC]: recreate the realistic cinematic lighting, skin texture, and emotional visual depth from the attached reference.",
         "High-drama cinematic visual representing [TOPIC]: extreme contrast between key light and deep shadows, exact color saturation and lens geometry from reference."
-      ]
+      ],
+      "preview": "images/previews/ref-63.webp"
     },
     {
       "id": "ref-64",
@@ -2716,7 +2787,8 @@ window.VAULT_DATA = {
         "Creator gesture with dramatic negative space, strictly following the color blocking and stark graphic simplicity of the attached reference. Topic: [TOPIC].",
         "Radical minimalism: isolate the core concept of [TOPIC] using the exact palette, framing, and sharp brutalist aesthetic of the attached reference.",
         "Ultra-clean graphic thumbnail about [TOPIC]: bold monochrome backdrop with one vivid accent color, matching the composition of the reference image."
-      ]
+      ],
+      "preview": "images/previews/ref-64.webp"
     }
   ]
 };

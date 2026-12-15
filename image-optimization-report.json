@@ -1,0 +1,368 @@
+{
+  "references": 72,
+  "original_bytes": 154928603,
+  "gallery_bytes": 16016760,
+  "reduction_percent": 89.66,
+  "items": [
+    {
+      "id": "ref-65",
+      "original_bytes": 134138,
+      "gallery_bytes": 129580
+    },
+    {
+      "id": "ref-66",
+      "original_bytes": 119594,
+      "gallery_bytes": 109486
+    },
+    {
+      "id": "ref-67",
+      "original_bytes": 268106,
+      "gallery_bytes": 261636
+    },
+    {
+      "id": "ref-68",
+      "original_bytes": 75862,
+      "gallery_bytes": 71274
+    },
+    {
+      "id": "ref-69",
+      "original_bytes": 163012,
+      "gallery_bytes": 159586
+    },
+    {
+      "id": "ref-70",
+      "original_bytes": 221692,
+      "gallery_bytes": 214394
+    },
+    {
+      "id": "ref-71",
+      "original_bytes": 341804,
+      "gallery_bytes": 333850
+    },
+    {
+      "id": "ref-72",
+      "original_bytes": 356606,
+      "gallery_bytes": 317050
+    },
+    {
+      "id": "ref-01",
+      "original_bytes": 2957229,
+      "gallery_bytes": 303358
+    },
+    {
+      "id": "ref-02",
+      "original_bytes": 1805805,
+      "gallery_bytes": 103156
+    },
+    {
+      "id": "ref-03",
+      "original_bytes": 1483891,
+      "gallery_bytes": 61842
+    },
+    {
+      "id": "ref-04",
+      "original_bytes": 2470290,
+      "gallery_bytes": 209036
+    },
+    {
+      "id": "ref-05",
+      "original_bytes": 3410871,
+      "gallery_bytes": 412894
+    },
+    {
+      "id": "ref-06",
+      "original_bytes": 2229474,
+      "gallery_bytes": 162536
+    },
+    {
+      "id": "ref-07",
+      "original_bytes": 2157842,
+      "gallery_bytes": 160322
+    },
+    {
+      "id": "ref-08",
+      "original_bytes": 2336425,
+      "gallery_bytes": 247812
+    },
+    {
+      "id": "ref-09",
+      "original_bytes": 1792861,
+      "gallery_bytes": 97520
+    },
+    {
+      "id": "ref-10",
+      "original_bytes": 2541492,
+      "gallery_bytes": 210566
+    },
+    {
+      "id": "ref-11",
+      "original_bytes": 1393294,
+      "gallery_bytes": 60362
+    },
+    {
+      "id": "ref-12",
+      "original_bytes": 2910325,
+      "gallery_bytes": 277180
+    },
+    {
+      "id": "ref-13",
+      "original_bytes": 2550706,
+      "gallery_bytes": 258802
+    },
+    {
+      "id": "ref-14",
+      "original_bytes": 1902801,
+      "gallery_bytes": 183972
+    },
+    {
+      "id": "ref-15",
+      "original_bytes": 1086999,
+      "gallery_bytes": 52094
+    },
+    {
+      "id": "ref-16",
+      "original_bytes": 2836487,
+      "gallery_bytes": 283378
+    },
+    {
+      "id": "ref-17",
+      "original_bytes": 3042508,
+      "gallery_bytes": 305410
+    },
+    {
+      "id": "ref-18",
+      "original_bytes": 2576091,
+      "gallery_bytes": 230294
+    },
+    {
+      "id": "ref-19",
+      "original_bytes": 3532550,
+      "gallery_bytes": 425690
+    },
+    {
+      "id": "ref-20",
+      "original_bytes": 2876107,
+      "gallery_bytes": 286596
+    },
+    {
+      "id": "ref-21",
+      "original_bytes": 3148309,
+      "gallery_bytes": 403068
+    },
+    {
+      "id": "ref-22",
+      "original_bytes": 2792245,
+      "gallery_bytes": 248604
+    },
+    {
+      "id": "ref-23",
+      "original_bytes": 2152667,
+      "gallery_bytes": 196878
+    },
+    {
+      "id": "ref-24",
+      "original_bytes": 2836487,
+      "gallery_bytes": 283378
+    },
+    {
+      "id": "ref-25",
+      "original_bytes": 1941780,
+      "gallery_bytes": 160464
+    },
+    {
+      "id": "ref-26",
+      "original_bytes": 2620536,
+      "gallery_bytes": 276774
+    },
+    {
+      "id": "ref-27",
+      "original_bytes": 3148309,
+      "gallery_bytes": 403068
+    },
+    {
+      "id": "ref-28",
+      "original_bytes": 1965277,
+      "gallery_bytes": 188310
+    },
+    {
+      "id": "ref-29",
+      "original_bytes": 2447657,
+      "gallery_bytes": 243156
+    },
+    {
+      "id": "ref-30",
+      "original_bytes": 2312761,
+      "gallery_bytes": 206464
+    },
+    {
+      "id": "ref-31",
+      "original_bytes": 2893884,
+      "gallery_bytes": 305780
+    },
+    {
+      "id": "ref-32",
+      "original_bytes": 2247744,
+      "gallery_bytes": 226422
+    },
+    {
+      "id": "ref-33",
+      "original_bytes": 1532790,
+      "gallery_bytes": 89512
+    },
+    {
+      "id": "ref-34",
+      "original_bytes": 1686481,
+      "gallery_bytes": 124526
+    },
+    {
+      "id": "ref-35",
+      "original_bytes": 1954891,
+      "gallery_bytes": 170298
+    },
+    {
+      "id": "ref-36",
+      "original_bytes": 2335801,
+      "gallery_bytes": 229474
+    },
+    {
+      "id": "ref-37",
+      "original_bytes": 1961471,
+      "gallery_bytes": 180178
+    },
+    {
+      "id": "ref-38",
+      "original_bytes": 2784935,
+      "gallery_bytes": 305848
+    },
+    {
+      "id": "ref-39",
+      "original_bytes": 1950209,
+      "gallery_bytes": 152964
+    },
+    {
+      "id": "ref-40",
+      "original_bytes": 2022962,
+      "gallery_bytes": 169158
+    },
+    {
+      "id": "ref-41",
+      "original_bytes": 2229275,
+      "gallery_bytes": 168850
+    },
+    {
+      "id": "ref-42",
+      "original_bytes": 1656197,
+      "gallery_bytes": 142696
+    },
+    {
+      "id": "ref-43",
+      "original_bytes": 2459754,
+      "gallery_bytes": 221642
+    },
+    {
+      "id": "ref-44",
+      "original_bytes": 2130591,
+      "gallery_bytes": 175666
+    },
+    {
+      "id": "ref-45",
+      "original_bytes": 3143376,
+      "gallery_bytes": 367832
+    },
+    {
+      "id": "ref-46",
+      "original_bytes": 2156879,
+      "gallery_bytes": 180120
+    },
+    {
+      "id": "ref-47",
+      "original_bytes": 1536218,
+      "gallery_bytes": 84844
+    },
+    {
+      "id": "ref-48",
+      "original_bytes": 2346013,
+      "gallery_bytes": 222806
+    },
+    {
+      "id": "ref-49",
+      "original_bytes": 2767505,
+      "gallery_bytes": 274670
+    },
+    {
+      "id": "ref-50",
+      "original_bytes": 2507416,
+      "gallery_bytes": 159972
+    },
+    {
+      "id": "ref-51",
+      "original_bytes": 3264063,
+      "gallery_bytes": 418272
+    },
+    {
+      "id": "ref-52",
+      "original_bytes": 3181514,
+      "gallery_bytes": 419070
+    },
+    {
+      "id": "ref-53",
+      "original_bytes": 2925707,
+      "gallery_bytes": 285074
+    },
+    {
+      "id": "ref-54",
+      "original_bytes": 2356473,
+      "gallery_bytes": 149452
+    },
+    {
+      "id": "ref-55",
+      "original_bytes": 2926115,
+      "gallery_bytes": 290466
+    },
+    {
+      "id": "ref-56",
+      "original_bytes": 2821365,
+      "gallery_bytes": 252156
+    },
+    {
+      "id": "ref-57",
+      "original_bytes": 2119096,
+      "gallery_bytes": 151282
+    },
+    {
+      "id": "ref-58",
+      "original_bytes": 2350891,
+      "gallery_bytes": 235652
+    },
+    {
+      "id": "ref-59",
+      "original_bytes": 2422463,
+      "gallery_bytes": 209502
+    },
+    {
+      "id": "ref-60",
+      "original_bytes": 2151510,
+      "gallery_bytes": 183194
+    },
+    {
+      "id": "ref-61",
+      "original_bytes": 3015398,
+      "gallery_bytes": 367344
+    },
+    {
+      "id": "ref-62",
+      "original_bytes": 2531381,
+      "gallery_bytes": 261816
+    },
+    {
+      "id": "ref-63",
+      "original_bytes": 2439640,
+      "gallery_bytes": 245232
+    },
+    {
+      "id": "ref-64",
+      "original_bytes": 1177705,
+      "gallery_bytes": 55150
+    }
+  ]
+}
