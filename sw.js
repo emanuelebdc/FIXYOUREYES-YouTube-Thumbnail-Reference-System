@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fixyoureyes-v2026-curated-title';
+const CACHE_NAME = 'fixyoureyes-v2026-three-columns';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
