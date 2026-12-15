@@ -199,22 +199,6 @@ body[data-gallery-columns="4"] .gallery-container{max-width:1500px}
             </div>
           </div>
 
-          <!-- TRY WITH THIS PROMPT SECTION (1 DYNAMIC RANDOM PROMPT) -->
-          <section class="modal-prompts-section">
-            <div class="prompts-section-header">
-              <span class="prompts-section-title">TRY WITH THIS PROMPT</span>
-              <button id="btnShufflePrompt" class="btn-shuffle-prompt" title="Get another random prompt for this style">
-                <span>🎲 NEW PROMPT</span>
-              </button>
-            </div>
-
-            <!-- Single dynamic prompt card -->
-            <div class="prompt-single-card" id="singlePromptContainer">
-              <!-- Injected by JavaScript -->
-            </div>
-          </section>
-
-
           <!-- Open Source Project Credits by Emanuele BDC -->
           <footer class="ref-modal-card-footer">
             <span class="card-credit-text">An open source project by </span>
@@ -244,7 +228,7 @@ body[data-gallery-columns="4"] .gallery-container{max-width:1500px}
         <div class="side-menu-group">
           <span class="side-group-label">ABOUT</span>
           <p class="side-project-desc">
-            FIXYOUREYES is an open source 16:9 YouTube Thumbnail Design Reference System created by Emanuele BDC. A curated collection of AI visual directions, palettes, and prompt recipes engineered for high-CTR creator workflows.
+            FIXYOUREYES is an open source 16:9 YouTube Thumbnail Design Reference System created by Emanuele BDC. A curated collection of AI visual directions, and palettes engineered for high-CTR creator workflows.
           </p>
         </div>
 
@@ -311,7 +295,7 @@ body[data-gallery-columns="4"] .gallery-container{max-width:1500px}
 
   <!-- Scripts -->
   <script src="js/data.js?v=2026_previews_v1"></script>
-  <script src="js/app.js?v=2026_shuffle_v1"></script>
+  <script src="js/app.js?v=2026_no_prompt_v1"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"cfec006e98504904a8faf6e3c07e3016","spa":false}'></script>
 <script id="gallery-layout-script">
 (()=>{const grid=document.getElementById("galleryGrid");const controls=document.querySelectorAll(".layout-button");function setLayout(n){if(![1,2,4].includes(n))return;document.body.dataset.galleryColumns=String(n);grid.dataset.columns=String(n);controls.forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.columns)===n)));}controls.forEach(b=>b.addEventListener("click",()=>setLayout(Number(b.dataset.columns))));setLayout(1);})();
