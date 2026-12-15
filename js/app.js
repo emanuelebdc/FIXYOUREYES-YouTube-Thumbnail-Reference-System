@@ -14,7 +14,6 @@
     currentPage: 1,
     itemsPerPage: 20,
     modalCurrentIndex: 0,
-    currentPromptIndex: 0,
     searchQuery: '',
     currentPackFilter: null,
     styleFilter: 'all',
@@ -70,8 +69,6 @@
     el.modalImage = document.getElementById('modalImage');
     el.modalTitle = document.getElementById('modalTitle');
     el.modalPaletteSwatches = document.getElementById('modalPaletteSwatches');
-    el.btnShufflePrompt = document.getElementById('btnShufflePrompt');
-    el.singlePromptContainer = document.getElementById('singlePromptContainer');
 
     // Action Buttons
     el.btnCopyImage = document.getElementById('btnCopyImage');
@@ -297,7 +294,7 @@
       const img=document.createElement('img');img.src=item.preview || item.image;img.alt=item.title;img.loading='lazy';img.decoding='async';img.className='card-image';if(item.preview)img.addEventListener('error',()=>{if(img.getAttribute('src')!==item.image)img.src=item.image;},{once:true});
       copy.appendChild(img);copy.addEventListener('click',()=>copyImageToClipboard(item.image,item.title));
       const tools=document.createElement('div');tools.className='ref-tools';
-      const detail=document.createElement('button');detail.type='button';detail.className='ref-tool';detail.textContent='ⓘ';detail.title='View details and prompts';detail.setAttribute('aria-label','Details: '+item.title);detail.addEventListener('click',()=>openModal(globalFilteredIndex));
+      const detail=document.createElement('button');detail.type='button';detail.className='ref-tool';detail.textContent='ⓘ';detail.title='View details';detail.setAttribute('aria-label','Details: '+item.title);detail.addEventListener('click',()=>openModal(globalFilteredIndex));
       const star=document.createElement('button');star.type='button';star.className='ref-tool ref-star';updateStar(star,item);star.addEventListener('click',()=>toggleFavorite(item,star));
       tools.append(detail,star);card.append(copy,tools);
       el.galleryGrid.appendChild(card);
@@ -389,8 +386,6 @@
     if (index >= state.filteredItems.length) index = state.filteredItems.length - 1;
 
     state.modalCurrentIndex = index;
-    // Choose initial random prompt
-    state.currentPromptIndex = 0;
     updateModalContent();
 
     el.referenceModal.classList.add('open');
@@ -419,14 +414,12 @@
   function modalNext() {
     if (state.filteredItems.length <= 1) return;
     state.modalCurrentIndex = (state.modalCurrentIndex + 1) % state.filteredItems.length;
-    state.currentPromptIndex = 0;
     updateModalContent();
   }
 
   function modalPrev() {
     if (state.filteredItems.length <= 1) return;
     state.modalCurrentIndex = (state.modalCurrentIndex - 1 + state.filteredItems.length) % state.filteredItems.length;
-    state.currentPromptIndex = 0;
     updateModalContent();
   }
 
@@ -471,8 +464,6 @@
       el.modalPaletteSwatches.appendChild(swatch);
     });
 
-    // Render 1 SINGLE RANDOM PROMPT for this view
-    renderSingleRandomPrompt(item);
 
     // Update Action Button Bindings
     el.btnCopyImage.onclick = () => copyImageToClipboard(item.image, item.title);
@@ -496,63 +487,6 @@
     );
     el.btnEmailShare.href = `mailto:?subject=${emailSubject}&body=${emailBody}`;
 
-    // Shuffle Button Binding
-    el.btnShufflePrompt.onclick = () => {
-      shufflePrompt(item);
-    };
-  }
-
-  // --- Render 1 Single Random Prompt ---
-  function renderSingleRandomPrompt(item) {
-    if (!el.singlePromptContainer) return;
-    el.singlePromptContainer.innerHTML = '';
-
-    const pool = item.promptPool || [
-      'Use attached image as visual reference for color palette, lighting, and composition. Create a high-CTR YouTube thumbnail about [TOPIC].',
-      'Creator portrait in the exact artistic direction, lighting, and visual contrast of the attached reference image.',
-      'Conceptual visual hook representing [TOPIC]: matching the mood, texture, and crisp framing of the attached reference.'
-    ];
-
-    // Pick random index
-    if (state.currentPromptIndex === 0) {
-      state.currentPromptIndex = Math.floor(Math.random() * pool.length);
-    }
-
-    const currentPromptText = pool[state.currentPromptIndex % pool.length];
-
-    const card = document.createElement('div');
-    card.className = 'prompt-card-item';
-    card.innerHTML = `
-      <div class="prompt-card-top">
-        <span class="prompt-tag-badge">AI PROMPT RECIPE</span>
-        <button class="btn-copy-prompt" title="Copy prompt to clipboard">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="9" y="9" width="13" height="13"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-          <span>COPY PROMPT</span>
-        </button>
-      </div>
-      <p class="prompt-text-box">${escapeHtml(currentPromptText)}</p>
-    `;
-
-    const copyBtn = card.querySelector('.btn-copy-prompt');
-    copyBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      copyText(currentPromptText, 'Prompt copied to clipboard');
-    });
-
-    el.singlePromptContainer.appendChild(card);
-  }
-
-  function shufflePrompt(item) {
-    const pool = item.promptPool || [];
-    if (pool.length <= 1) return;
-    let nextIndex;
-    do {
-      nextIndex = Math.floor(Math.random() * pool.length);
-    } while (nextIndex === state.currentPromptIndex && pool.length > 1);
-
-    state.currentPromptIndex = nextIndex;
-    renderSingleRandomPrompt(item);
-    showToast('New prompt generated');
   }
 
   // --- Action 1: Copy Image to Clipboard ---
