@@ -39,6 +39,13 @@ body[data-gallery-columns="4"] .gallery-container{max-width:1500px}
 #galleryGrid .vault-ref-card{min-width:0;width:100%}#galleryGrid .empty-search-state{grid-column:1/-1}
 @media(max-width:640px){body[data-gallery-columns="4"] .gallery-container{padding-left:.5rem;padding-right:.5rem}body #galleryGrid[data-columns="4"]{gap:5px}#galleryGrid[data-columns="4"] .vault-ref-card{aspect-ratio:auto;display:flex;flex-direction:column;align-items:stretch}#galleryGrid[data-columns="4"] .ref-copy{aspect-ratio:16/9;height:auto;min-width:0}#galleryGrid[data-columns="4"] .ref-tools{position:static;display:grid;grid-template-columns:1fr;gap:1px}#galleryGrid[data-columns="4"] .ref-tool{min-width:0;width:100%;min-height:44px;font-size:1.1rem}}
 </style>
+<style id="copy-overlay-style">
+.copy-feedback-overlay{position:fixed;inset:0;z-index:20000;display:grid;place-items:center;pointer-events:none;background:rgba(0,0,0,.18);opacity:0;visibility:hidden;transition:opacity .12s ease,visibility .12s ease}
+.copy-feedback-overlay.is-visible{opacity:1;visibility:visible}
+.copy-feedback-panel{display:flex;align-items:center;justify-content:center;gap:14px;min-width:220px;padding:24px 32px;background:#111;color:#fff;border:2px solid #fff;box-shadow:6px 6px 0 rgba(0,0,0,.3);font-family:Helvetica,Arial,sans-serif;font-size:clamp(1.35rem,5vw,2rem);font-weight:900;letter-spacing:.04em}
+.copy-feedback-panel svg{flex:none}
+@media(prefers-reduced-motion:reduce){.copy-feedback-overlay{transition:none}}
+</style>
 </head>
 <body>
 
@@ -306,5 +313,6 @@ body[data-gallery-columns="4"] .gallery-container{max-width:1500px}
 <script id="gallery-layout-script">
 (()=>{const grid=document.getElementById("galleryGrid");const controls=document.querySelectorAll(".layout-button");function setLayout(n){if(![1,2,4].includes(n))return;document.body.dataset.galleryColumns=String(n);grid.dataset.columns=String(n);controls.forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.columns)===n)));}controls.forEach(b=>b.addEventListener("click",()=>setLayout(Number(b.dataset.columns))));setLayout(1);})();
 </script>
+<div id="copyFeedbackOverlay" class="copy-feedback-overlay"><div class="copy-feedback-panel"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m4 12 5 5L20 6"/></svg><span id="copyFeedbackText" role="status" aria-live="polite"></span></div></div><script>(()=>{const overlay=document.getElementById("copyFeedbackOverlay"),label=document.getElementById("copyFeedbackText");let timer;window.showCopyFeedback=()=>{clearTimeout(timer);label.textContent="COPIED";overlay.classList.add("is-visible");timer=setTimeout(()=>{overlay.classList.remove("is-visible");label.textContent=""},1100)};const container=document.getElementById("toastContainer");if(container)new MutationObserver(()=>{for(const node of [...container.children]){if(node.textContent.trim()==="Image copied to clipboard"){node.remove();window.showCopyFeedback()}}}).observe(container,{childList:true,subtree:true});})();</script>
 </body>
 </html>
