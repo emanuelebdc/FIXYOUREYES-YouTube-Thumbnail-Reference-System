@@ -19,7 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800;900&family=Space+Grotesk:wght@700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=2026_detail_alignment_v1">
 <style id="gallery-layout-style">
-.layout-switch .layout-button .layout-icon{width:24px;height:24px;gap:3px}.layout-switch .layout-button{min-width:48px;min-height:44px}.layout-switch .layout-icon-4{grid-template-columns:repeat(4,1fr);grid-template-rows:1fr;gap:2px}.layout-switch .layout-icon-2{grid-template-rows:1fr}
+.layout-switch .layout-button .layout-icon{width:24px;height:24px;gap:3px}.layout-switch .layout-button{min-width:48px;min-height:44px}.layout-switch .layout-icon-3{grid-template-columns:repeat(3,1fr);grid-template-rows:1fr;gap:2px}.layout-switch .layout-icon-2{grid-template-rows:1fr}
 
 .layout-switch{display:flex;align-items:center;gap:6px;flex-shrink:0;margin-left:auto}
 .layout-label{font-size:.76rem;font-weight:900;letter-spacing:.06em}
@@ -30,16 +30,16 @@
 .layout-icon i{display:block;background:currentColor}
 .layout-icon-1{grid-template-columns:1fr}
 .layout-icon-2{grid-template-columns:repeat(2,1fr)}
-.layout-icon-4{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(2,1fr)}
+.layout-icon-3{grid-template-columns:repeat(3,1fr);grid-template-rows:1fr}
 @media(max-width:480px){.layout-switch{gap:4px;margin-left:0}.layout-switch .layout-button{min-width:44px;padding:5px 7px}.layout-label{font-size:.68rem}}
 
 body #galleryGrid{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));align-items:start}
 body #galleryGrid[data-columns="2"]{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-body #galleryGrid[data-columns="4"]{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+body #galleryGrid[data-columns="3"]{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 body[data-gallery-columns="2"] .gallery-container{max-width:1200px}
-body[data-gallery-columns="4"] .gallery-container{max-width:1500px}
+body[data-gallery-columns="3"] .gallery-container{max-width:1500px}
 #galleryGrid .vault-ref-card{min-width:0;width:100%}#galleryGrid .empty-search-state{grid-column:1/-1}
-@media(max-width:640px){body[data-gallery-columns="4"] .gallery-container{padding-left:.5rem;padding-right:.5rem}body #galleryGrid[data-columns="4"]{gap:5px}#galleryGrid[data-columns="4"] .vault-ref-card{aspect-ratio:auto;display:flex;flex-direction:column;align-items:stretch}#galleryGrid[data-columns="4"] .ref-copy{aspect-ratio:16/9;height:auto;min-width:0}#galleryGrid[data-columns="4"] .ref-tools{position:static;display:grid;grid-template-columns:1fr;gap:1px}#galleryGrid[data-columns="4"] .ref-tool{min-width:0;width:100%;min-height:44px;font-size:1.1rem}}
+@media(max-width:640px){body[data-gallery-columns="3"] .gallery-container{padding-left:.5rem;padding-right:.5rem}body #galleryGrid[data-columns="3"]{gap:5px}#galleryGrid[data-columns="3"] .vault-ref-card{aspect-ratio:auto;display:flex;flex-direction:column;align-items:stretch}#galleryGrid[data-columns="3"] .ref-copy{aspect-ratio:16/9;height:auto;min-width:0}#galleryGrid[data-columns="3"] .ref-tools{position:static;display:grid;grid-template-columns:1fr;gap:1px}#galleryGrid[data-columns="3"] .ref-tool{min-width:0;width:100%;min-height:44px;font-size:1.1rem}}
 </style>
 <style id="copy-overlay-style">
 .copy-feedback-overlay{position:fixed;inset:0;z-index:20000;display:grid;place-items:center;pointer-events:none;background:rgba(0,0,0,.18);opacity:0;visibility:hidden;transition:opacity .12s ease,visibility .12s ease}
@@ -87,7 +87,7 @@ body[data-gallery-columns="4"] .gallery-container{max-width:1500px}
           <button id="searchClearBtn" class="search-clear-btn" aria-label="Clear search" title="Clear">✕</button>
         </div>
       </div>
-      <div class="quick-actions"><button type="button" id="favoritesToggle" aria-pressed="false" class="favorites-toggle">☆ FAVORITES <span id="favoritesCount">0</span></button><span class="quick-hint">CLICK IMAGE TO COPY</span><div class="layout-switch" role="group" aria-label="Gallery columns"><button type="button" class="layout-button" data-columns="1" aria-pressed="true" aria-label="1 column" title="1 column"><span class="layout-icon layout-icon-1" aria-hidden="true"><i></i></span></button><button type="button" class="layout-button" data-columns="2" aria-pressed="false" aria-label="2 columns" title="2 columns"><span class="layout-icon layout-icon-2" aria-hidden="true"><i></i><i></i></span></button><button type="button" class="layout-button" data-columns="4" aria-pressed="false" aria-label="4 columns" title="4 columns"><span class="layout-icon layout-icon-4" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button><button type="button" class="shuffle-button" id="shuffleReferencesBtn" title="Shuffle all references" aria-label="Shuffle all references"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"><path d="M3 6h3c5 0 7 12 12 12h3M17 14l4 4-4 4M3 18h3c5 0 7-12 12-12h3M17 2l4 4-4 4"/></svg><span>SHUFFLE</span></button></div></div>
+      <div class="quick-actions"><button type="button" id="favoritesToggle" aria-pressed="false" class="favorites-toggle">☆ FAVORITES <span id="favoritesCount">0</span></button><span class="quick-hint">CLICK IMAGE TO COPY</span><div class="layout-switch" role="group" aria-label="Gallery columns"><button type="button" class="layout-button" data-columns="1" aria-pressed="true" aria-label="1 column" title="1 column"><span class="layout-icon layout-icon-1" aria-hidden="true"><i></i></span></button><button type="button" class="layout-button" data-columns="2" aria-pressed="false" aria-label="2 columns" title="2 columns"><span class="layout-icon layout-icon-2" aria-hidden="true"><i></i><i></i></span></button><button type="button" class="layout-button" data-columns="3" aria-pressed="false" aria-label="3 columns" title="3 columns"><span class="layout-icon layout-icon-3" aria-hidden="true"><i></i><i></i><i></i></span></button><button type="button" class="shuffle-button" id="shuffleReferencesBtn" title="Shuffle all references" aria-label="Shuffle all references"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"><path d="M3 6h3c5 0 7 12 12 12h3M17 14l4 4-4 4M3 18h3c5 0 7-12 12-12h3M17 2l4 4-4 4"/></svg><span>SHUFFLE</span></button></div></div>
     </div>
   </header>
 
@@ -298,7 +298,7 @@ body[data-gallery-columns="4"] .gallery-container{max-width:1500px}
   <script src="js/app.js?v=2026_random_launch_v1"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"cfec006e98504904a8faf6e3c07e3016","spa":false}'></script>
 <script id="gallery-layout-script">
-(()=>{const grid=document.getElementById("galleryGrid");const controls=document.querySelectorAll(".layout-button");function setLayout(n){if(![1,2,4].includes(n))return;document.body.dataset.galleryColumns=String(n);grid.dataset.columns=String(n);controls.forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.columns)===n)));}controls.forEach(b=>b.addEventListener("click",()=>setLayout(Number(b.dataset.columns))));setLayout(1);})();
+(()=>{const grid=document.getElementById("galleryGrid");const controls=document.querySelectorAll(".layout-button");function setLayout(n){if(![1,2,3].includes(n))return;document.body.dataset.galleryColumns=String(n);grid.dataset.columns=String(n);controls.forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.columns)===n)));}controls.forEach(b=>b.addEventListener("click",()=>setLayout(Number(b.dataset.columns))));setLayout(1);})();
 </script>
 <div id="copyFeedbackOverlay" class="copy-feedback-overlay"><div class="copy-feedback-panel"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m4 12 5 5L20 6"/></svg><span id="copyFeedbackText" role="status" aria-live="polite"></span></div></div><script>(()=>{const overlay=document.getElementById("copyFeedbackOverlay"),label=document.getElementById("copyFeedbackText");let timer;window.showCopyFeedback=()=>{clearTimeout(timer);label.textContent="COPIED";overlay.classList.add("is-visible");timer=setTimeout(()=>{overlay.classList.remove("is-visible");label.textContent=""},1100)};const container=document.getElementById("toastContainer");if(container)new MutationObserver(()=>{for(const node of [...container.children]){if(node.textContent.trim()==="Image copied to clipboard"){node.remove();window.showCopyFeedback()}}}).observe(container,{childList:true,subtree:true});})();</script>
 </body>
